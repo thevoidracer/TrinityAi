@@ -11,15 +11,17 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg-main: #ffffff;
-      --bg-soft: #f8fafc;
-      --bg-card: #ffffff;
-      --border-light: #e2e8f0;
-      --blue-primary: #2563eb;
-      --blue-hover: #1d4ed8;
-      --blue-soft: #eff6ff;
-      --text-main: #0f172a;
-      --text-muted: #64748b;
+      --bg-main: #0a0e1a;
+      --bg-soft: #111827;
+      --bg-card: #1a1f2e;
+      --border-light: #2a3042;
+      --blue-primary: #7c3aed;
+      --blue-hover: #6d28d9;
+      --blue-soft: rgba(124, 58, 237, 0.1);
+      --text-main: #e2e8f0;
+      --text-muted: #94a3b8;
+      --purple-glow: rgba(124, 58, 237, 0.15);
+      --purple-accent: #a78bfa;
     }
 
     * { box-sizing: border-box; }
@@ -58,13 +60,13 @@
     /* Scrollbar Styling */
     ::-webkit-scrollbar { width: 6px; height: 6px; }
     ::-webkit-scrollbar-track { background: transparent; }
-    ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
-    ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+    ::-webkit-scrollbar-thumb { background: #2a3042; border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #3a4052; }
 
     /* Subtle Hero Gradient */
     .hero-surface {
-      background: radial-gradient(circle at 15% 15%, #eff6ff 0%, #ffffff 45%),
-                  radial-gradient(circle at 85% 80%, #e0f2fe 0%, #ffffff 50%);
+      background: radial-gradient(circle at 15% 15%, #1a1040 0%, #0a0e1a 45%),
+                  radial-gradient(circle at 85% 80%, #0f1a30 0%, #0a0e1a 50%);
     }
 
     @keyframes pulseDot {
@@ -108,7 +110,7 @@
       display: inline-block;
       width: 2px;
       height: 1em;
-      background-color: #2563eb;
+      background-color: #7c3aed;
       margin-left: 2px;
       vertical-align: text-bottom;
       animation: cursorBlink 0.85s infinite;
@@ -116,7 +118,7 @@
   </style>
   <script src="https://js.stripe.com/v3/"></script>
 </head>
-<body class="antialiased selection:bg-blue-100 selection:text-blue-900">
+<body class="antialiased selection:bg-purple-900 selection:text-purple-200">
 
   <!-- ========================================================= -->
   <!-- 1. SMOOTH AUTH / LANDING SCREEN                           -->
@@ -126,7 +128,7 @@
     <header class="w-full max-w-6xl mx-auto px-6 py-5 flex items-center justify-between">
       <div class="flex items-center gap-2.5">
         <!-- Custom Trinity 3-Node Geometric Symbol -->
-        <div class="w-9 h-9 rounded-xl bg-blue-600 flex items-center justify-center text-white shadow-sm shadow-blue-600/20">
+        <div class="w-9 h-9 rounded-xl bg-purple-600 flex items-center justify-center text-white shadow-sm shadow-purple-600/20">
           <svg class="w-5 h-5" viewBox="0 0 32 32" fill="none">
             <ellipse cx="16" cy="16" rx="11" ry="4.5" transform="rotate(-30 16 16)" stroke="currentColor" stroke-width="2"/>
             <ellipse cx="16" cy="16" rx="11" ry="4.5" transform="rotate(30 16 16)" stroke="currentColor" stroke-width="2"/>
@@ -134,10 +136,10 @@
             <circle cx="16" cy="16" r="2.6" fill="currentColor"/>
           </svg>
         </div>
-        <span class="font-bold text-xl tracking-tight text-slate-900">Trinity <span class="text-blue-600">AI</span></span>
+        <span class="font-bold text-xl tracking-tight text-slate-100">Trinity <span class="text-purple-400">AI</span></span>
       </div>
-      <div class="flex items-center gap-2 text-xs font-medium text-blue-700 bg-blue-50 border border-blue-200 px-3 py-1.5 rounded-full">
-        <span class="w-2 h-2 rounded-full bg-blue-600 live-dot"></span>
+      <div class="flex items-center gap-2 text-xs font-medium text-purple-300 bg-purple-900/30 border border-purple-800 px-3 py-1.5 rounded-full">
+        <span class="w-2 h-2 rounded-full bg-purple-600 live-dot"></span>
         Live Research &amp; AI Tools Built In
       </div>
     </header>
@@ -146,42 +148,42 @@
     <main class="w-full max-w-5xl mx-auto px-6 py-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
       <!-- Left Value Proposition -->
       <div class="lg:col-span-7 space-y-5">
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-medium">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1e2435] text-slate-300 text-xs font-medium">
           Clean Workspace &bull; Verified Web Sources &bull; Adaptive Intelligence
         </div>
-        <h1 class="text-4xl sm:text-5xl font-bold tracking-tight text-slate-900 leading-[1.12]">
-          An AI workspace that <span class="text-blue-600">reads the web</span> and grows sharper every chat.
+        <h1 class="text-4xl sm:text-5xl font-bold tracking-tight text-slate-100 leading-[1.12]">
+          An AI workspace that <span class="text-purple-400">reads the web</span> and grows sharper every chat.
         </h1>
-        <p class="text-slate-600 text-base sm:text-lg leading-relaxed max-w-xl">
+        <p class="text-slate-400 text-base sm:text-lg leading-relaxed max-w-xl">
           Organize deep work into dedicated Projects, teach Trinity specialized jobs with reusable Skills, and generate images right in chat without unverified noise.
         </p>
 
         <!-- Clean Capability Pills -->
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
-          <div class="p-3.5 rounded-xl bg-white border border-slate-200 shadow-xs">
-            <div class="text-blue-600 font-semibold text-sm mb-1">Live Web Research</div>
-            <p class="text-xs text-slate-500">Multi-source search &amp; live page reader with verified citations.</p>
+          <div class="p-3.5 rounded-xl bg-[#1a1f2e] border border-[#2a3042] shadow-xs">
+            <div class="text-purple-400 font-semibold text-sm mb-1">Live Web Research</div>
+            <p class="text-xs text-slate-400">Multi-source search &amp; live page reader with verified citations.</p>
           </div>
-          <div class="p-3.5 rounded-xl bg-white border border-slate-200 shadow-xs">
-            <div class="text-blue-600 font-semibold text-sm mb-1">Built-in Image Generator</div>
-            <p class="text-xs text-slate-500">Ask Trinity to create any image and it appears inline in chat.</p>
+          <div class="p-3.5 rounded-xl bg-[#1a1f2e] border border-[#2a3042] shadow-xs">
+            <div class="text-purple-400 font-semibold text-sm mb-1">Built-in Image Generator</div>
+            <p class="text-xs text-slate-400">Ask Trinity to create any image and it appears inline in chat.</p>
           </div>
-          <div class="p-3.5 rounded-xl bg-white border border-slate-200 shadow-xs">
-            <div class="text-blue-600 font-semibold text-sm mb-1">Custom Skills</div>
-            <p class="text-xs text-slate-500">Train Trinity on repeatable workflows, rubrics, and coding styles.</p>
+          <div class="p-3.5 rounded-xl bg-[#1a1f2e] border border-[#2a3042] shadow-xs">
+            <div class="text-purple-400 font-semibold text-sm mb-1">Custom Skills</div>
+            <p class="text-xs text-slate-400">Train Trinity on repeatable workflows, rubrics, and coding styles.</p>
           </div>
         </div>
       </div>
 
       <!-- Right Auth Card -->
       <div class="lg:col-span-5">
-        <div class="bg-white border border-slate-200 rounded-2xl shadow-xl shadow-slate-200/60 p-6 sm:p-7">
+        <div class="bg-[#1a1f2e] border border-[#2a3042] rounded-2xl shadow-xl shadow-slate-200/60 p-6 sm:p-7">
           <!-- Segmented Tabs -->
-          <div class="grid grid-cols-2 p-1 bg-slate-100 rounded-xl mb-6">
-            <button id="tabSignIn" onclick="switchAuthMode('signin')" class="py-2 text-sm font-semibold rounded-lg bg-white text-blue-600 shadow-xs transition cursor-pointer">
+          <div class="grid grid-cols-2 p-1 bg-[#1e2435] rounded-xl mb-6">
+            <button id="tabSignIn" onclick="switchAuthMode('signin')" class="py-2 text-sm font-semibold rounded-lg bg-[#1a1f2e] text-purple-400 shadow-xs transition cursor-pointer">
               Sign In
             </button>
-            <button id="tabSignUp" onclick="switchAuthMode('signup')" class="py-2 text-sm font-semibold rounded-lg text-slate-600 hover:text-slate-900 transition cursor-pointer">
+            <button id="tabSignUp" onclick="switchAuthMode('signup')" class="py-2 text-sm font-semibold rounded-lg text-slate-400 hover:text-slate-100 transition cursor-pointer">
               Create Account
             </button>
           </div>
@@ -191,48 +193,48 @@
 
           <form id="authForm" onsubmit="handleAuthSubmit(event)" class="space-y-4">
             <div id="nameFieldWrap" class="hidden">
-              <label class="block text-xs font-semibold text-slate-700 mb-1.5">Display Name</label>
+              <label class="block text-xs font-semibold text-slate-300 mb-1.5">Display Name</label>
               <input id="authName" type="text" placeholder="Alex Rivera"
-                class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition" />
+                class="w-full px-3.5 py-2.5 rounded-xl border border-[#2a3042] text-sm focus:outline-none focus:border-purple-600 focus:ring-2 focus:ring-purple-900/30 transition" />
             </div>
 
             <div>
-              <label class="block text-xs font-semibold text-slate-700 mb-1.5">Username or Email</label>
+              <label class="block text-xs font-semibold text-slate-300 mb-1.5">Username or Email</label>
               <input id="authEmail" type="text" required placeholder="you@example.com" autocomplete="username"
-                class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition" />
+                class="w-full px-3.5 py-2.5 rounded-xl border border-[#2a3042] text-sm focus:outline-none focus:border-purple-600 focus:ring-2 focus:ring-purple-900/30 transition" />
             </div>
 
             <div>
               <div class="flex items-center justify-between mb-1.5">
-                <label class="block text-xs font-semibold text-slate-700">Password</label>
-                <button type="button" onclick="togglePasswordPeek()" class="text-xs text-blue-600 hover:underline font-medium cursor-pointer" id="peekBtn">Show</button>
+                <label class="block text-xs font-semibold text-slate-300">Password</label>
+                <button type="button" onclick="togglePasswordPeek()" class="text-xs text-purple-400 hover:underline font-medium cursor-pointer" id="peekBtn">Show</button>
               </div>
               <input id="authPassword" type="password" required placeholder="••••••••" autocomplete="current-password"
-                class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-blue-600 focus:ring-2 focus:ring-blue-100 transition" />
+                class="w-full px-3.5 py-2.5 rounded-xl border border-[#2a3042] text-sm focus:outline-none focus:border-purple-600 focus:ring-2 focus:ring-purple-900/30 transition" />
             </div>
 
             <div class="flex items-center justify-between pt-0.5">
               <label class="inline-flex items-center gap-2 cursor-pointer select-none">
-                <input id="rememberMeCheck" type="checkbox" checked class="w-4 h-4 rounded border-slate-300 text-blue-600 focus:ring-blue-500" />
-                <span class="text-xs text-slate-600">Keep me signed in on this device</span>
+                <input id="rememberMeCheck" type="checkbox" checked class="w-4 h-4 rounded border-[#2a3042] text-purple-400 focus:ring-purple-500" />
+                <span class="text-xs text-slate-400">Keep me signed in on this device</span>
               </label>
             </div>
 
             <button type="submit" id="authSubmitBtn"
-              class="w-full py-2.5 px-4 rounded-xl bg-blue-600 hover:bg-blue-700 active:scale-[0.99] text-white font-semibold text-sm shadow-sm shadow-blue-600/20 transition cursor-pointer">
+              class="w-full py-2.5 px-4 rounded-xl bg-purple-600 hover:bg-purple-700 active:scale-[0.99] text-white font-semibold text-sm shadow-sm shadow-purple-600/20 transition cursor-pointer">
               Continue to Workspace
             </button>
           </form>
 
           <!-- Quick Saved Accounts -->
-          <div id="savedAccountsSection" class="hidden mt-5 pt-4 border-t border-slate-100">
+          <div id="savedAccountsSection" class="hidden mt-5 pt-4 border-t border-[#232838]">
             <div class="text-[11px] font-semibold uppercase tracking-wider text-slate-400 mb-2">Quick Switch Account</div>
             <div id="savedAccountsList" class="space-y-1.5"></div>
           </div>
 
-          <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between">
-            <span class="text-xs text-slate-500">Just testing?</span>
-            <button type="button" onclick="loginAsGuest()" class="text-xs font-semibold text-blue-600 hover:text-blue-700 hover:underline cursor-pointer">
+          <div class="mt-5 pt-4 border-t border-[#232838] flex items-center justify-between">
+            <span class="text-xs text-slate-400">Just testing?</span>
+            <button type="button" onclick="loginAsGuest()" class="text-xs font-semibold text-purple-400 hover:text-purple-300 hover:underline cursor-pointer">
               Launch Guest Session &rarr;
             </button>
           </div>
@@ -248,17 +250,17 @@
   <!-- ========================================================= -->
   <!-- 2. MAIN WORKSPACE APPLICATION                             -->
   <!-- ========================================================= -->
-  <div id="appWorkspace" class="view-hidden flex flex-col bg-white overflow-hidden" style="height:100%">
+  <div id="appWorkspace" class="view-hidden flex flex-col bg-[#1a1f2e] overflow-hidden" style="height:100%">
 
     <!-- TOP NOTIFICATION & STATUS BAR -->
-    <div id="notificationBar" class="w-full bg-blue-50/90 border-b border-blue-100 px-4 py-2 flex items-center justify-between text-xs shrink-0">
+    <div id="notificationBar" class="w-full bg-purple-900/30/90 border-b border-purple-800/30 px-4 py-2 flex items-center justify-between text-xs shrink-0">
       <div class="flex items-center gap-2 min-w-0">
-        <span class="inline-flex items-center justify-center w-5 h-5 rounded-full bg-blue-600 text-white shrink-0">
+        <span class="inline-flex items-center justify-center w-5 h-5 rounded-full bg-purple-600 text-white shrink-0">
           <svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
           </svg>
         </span>
-        <span id="liveBannerText" class="text-slate-700 font-medium truncate">
+        <span id="liveBannerText" class="text-slate-300 font-medium truncate">
           Trinity is ready. Research the web, paste a credible URL, or ask for an image.
         </span>
       </div>
@@ -271,24 +273,24 @@
         </div>
 
         <!-- Tier Badge -->
-        <div id="tierBadge" class="hidden sm:flex items-center px-2 py-0.5 rounded-full bg-slate-100 border border-slate-200 text-slate-600 font-semibold text-[10px] uppercase tracking-wider">
+        <div id="tierBadge" class="hidden sm:flex items-center px-2 py-0.5 rounded-full bg-[#1e2435] border border-[#2a3042] text-slate-400 font-semibold text-[10px] uppercase tracking-wider">
           Free
         </div>
 
         <!-- Notification Bell Button -->
         <div class="relative">
-          <button onclick="toggleNotificationDrawer()" class="relative p-1.5 rounded-lg hover:bg-blue-100 text-slate-600 hover:text-blue-700 transition cursor-pointer" title="Activity & Notifications">
+          <button onclick="toggleNotificationDrawer()" class="relative p-1.5 rounded-lg hover:bg-purple-900/40 text-slate-400 hover:text-purple-300 transition cursor-pointer" title="Activity & Notifications">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9" />
             </svg>
-            <span id="notifBadge" class="hidden absolute top-1 right-1 w-2 h-2 rounded-full bg-blue-600"></span>
+            <span id="notifBadge" class="hidden absolute top-1 right-1 w-2 h-2 rounded-full bg-purple-600"></span>
           </button>
 
           <!-- Notification Dropdown Drawer -->
-          <div id="notificationDrawer" class="hidden absolute right-0 mt-2 w-80 bg-white border border-slate-200 rounded-2xl shadow-xl z-50 overflow-hidden">
-            <div class="px-4 py-3 bg-slate-50 border-b border-slate-200 flex items-center justify-between">
-              <span class="font-semibold text-xs text-slate-800">Activity Feed</span>
-              <button onclick="clearNotifications()" class="text-[11px] text-blue-600 hover:underline font-medium cursor-pointer">Clear all</button>
+          <div id="notificationDrawer" class="hidden absolute right-0 mt-2 w-80 bg-[#1a1f2e] border border-[#2a3042] rounded-2xl shadow-xl z-50 overflow-hidden">
+            <div class="px-4 py-3 bg-[#111827] border-b border-[#2a3042] flex items-center justify-between">
+              <span class="font-semibold text-xs text-slate-200">Activity Feed</span>
+              <button onclick="clearNotifications()" class="text-[11px] text-purple-400 hover:underline font-medium cursor-pointer">Clear all</button>
             </div>
             <div id="notificationList" class="max-h-64 overflow-y-auto divide-y divide-slate-100 text-xs">
               <div class="p-4 text-center text-slate-400">No recent notifications</div>
@@ -305,12 +307,12 @@
       <div id="sidebarBackdrop" onclick="toggleMobileSidebar(false)" class="hidden fixed inset-0 bg-slate-900/30 z-30 lg:hidden"></div>
 
       <!-- LEFT SIDEBAR (Clean: New Chat, Chat History, Projects, Skills) -->
-      <aside id="leftSidebar" class="fixed lg:static inset-y-0 left-0 z-40 w-72 bg-slate-50 border-r border-slate-200 flex flex-col transform -translate-x-full lg:translate-x-0 transition-transform duration-200">
+      <aside id="leftSidebar" class="fixed lg:static inset-y-0 left-0 z-40 w-72 bg-[#111827] border-r border-[#2a3042] flex flex-col transform -translate-x-full lg:translate-x-0 transition-transform duration-200">
         <!-- Brand & New Chat -->
-        <div class="p-4 border-b border-slate-200/80 space-y-3">
+        <div class="p-4 border-b border-[#2a3042]/80 space-y-3">
           <div class="flex items-center justify-between">
             <div class="flex items-center gap-2">
-              <div class="w-7 h-7 rounded-lg bg-blue-600 flex items-center justify-center text-white shadow-2xs">
+              <div class="w-7 h-7 rounded-lg bg-purple-600 flex items-center justify-center text-white shadow-2xs">
                 <svg class="w-4 h-4" viewBox="0 0 32 32" fill="none">
                   <ellipse cx="16" cy="16" rx="11" ry="4.5" transform="rotate(-30 16 16)" stroke="currentColor" stroke-width="2.2"/>
                   <ellipse cx="16" cy="16" rx="11" ry="4.5" transform="rotate(30 16 16)" stroke="currentColor" stroke-width="2.2"/>
@@ -318,14 +320,14 @@
                   <circle cx="16" cy="16" r="2.6" fill="currentColor"/>
                 </svg>
               </div>
-              <span class="font-bold text-slate-900 text-sm tracking-tight">Trinity AI</span>
+              <span class="font-bold text-slate-100 text-sm tracking-tight">Trinity AI</span>
             </div>
-            <button onclick="toggleMobileSidebar(false)" class="lg:hidden p-1 text-slate-400 hover:text-slate-700">
+            <button onclick="toggleMobileSidebar(false)" class="lg:hidden p-1 text-slate-400 hover:text-slate-300">
               <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
             </button>
           </div>
 
-          <button onclick="startNewChat()" class="w-full py-2.5 px-3.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-semibold text-xs flex items-center justify-center gap-2 shadow-xs transition cursor-pointer">
+          <button onclick="startNewChat()" class="w-full py-2.5 px-3.5 rounded-xl bg-purple-600 hover:bg-purple-700 text-white font-semibold text-xs flex items-center justify-center gap-2 shadow-xs transition cursor-pointer">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/></svg>
             New Chat
           </button>
@@ -333,28 +335,28 @@
 
         <!-- Primary Navigation -->
         <div class="px-3 pt-3 space-y-0.5">
-          <button id="navTabChats" onclick="switchSidebarSection('chats')" class="w-full flex items-center gap-2.5 px-3 py-2 rounded-lg bg-blue-50 text-blue-700 text-xs font-semibold transition cursor-pointer">
+          <button id="navTabChats" onclick="switchSidebarSection('chats')" class="w-full flex items-center gap-2.5 px-3 py-2 rounded-lg bg-purple-900/30 text-purple-300 text-xs font-semibold transition cursor-pointer">
             <span class="text-sm">💬</span> Chats
           </button>
-          <button id="navTabLessons" onclick="if(isProFeature('lessons')){showProGate('lessons');return;} openLessonsPage(); toggleMobileSidebar(false);" class="w-full flex items-center gap-2.5 px-3 py-2 rounded-lg text-slate-600 hover:bg-slate-100 text-xs font-semibold transition cursor-pointer">
+          <button id="navTabLessons" onclick="if(isProFeature('lessons')){showProGate('lessons');return;} openLessonsPage(); toggleMobileSidebar(false);" class="w-full flex items-center gap-2.5 px-3 py-2 rounded-lg text-slate-400 hover:bg-[#1e2435] text-xs font-semibold transition cursor-pointer">
             <span class="text-sm">📚</span> Lessons <span class="pro-lock-inline ml-auto text-[9px] font-bold text-amber-600 bg-amber-50 border border-amber-200 px-1.5 rounded-full">PRO</span>
           </button>
-          <button id="navTabProjects" onclick="if(isProFeature('projects')){showProGate('projects');return;} switchSidebarSection('projects')" class="w-full flex items-center gap-2.5 px-3 py-2 rounded-lg text-slate-600 hover:bg-slate-100 text-xs font-semibold transition cursor-pointer">
+          <button id="navTabProjects" onclick="if(isProFeature('projects')){showProGate('projects');return;} switchSidebarSection('projects')" class="w-full flex items-center gap-2.5 px-3 py-2 rounded-lg text-slate-400 hover:bg-[#1e2435] text-xs font-semibold transition cursor-pointer">
             <span class="text-sm">📁</span> Projects <span class="pro-lock-inline ml-auto text-[9px] font-bold text-amber-600 bg-amber-50 border border-amber-200 px-1.5 rounded-full">PRO</span>
           </button>
-          <button id="navTabSkills" onclick="if(isProFeature('skills')){showProGate('skills');return;} switchSidebarSection('skills')" class="w-full flex items-center gap-2.5 px-3 py-2 rounded-lg text-slate-600 hover:bg-slate-100 text-xs font-semibold transition cursor-pointer">
+          <button id="navTabSkills" onclick="if(isProFeature('skills')){showProGate('skills');return;} switchSidebarSection('skills')" class="w-full flex items-center gap-2.5 px-3 py-2 rounded-lg text-slate-400 hover:bg-[#1e2435] text-xs font-semibold transition cursor-pointer">
             <span class="text-sm">⚡</span> Skills <span class="pro-lock-inline ml-auto text-[9px] font-bold text-amber-600 bg-amber-50 border border-amber-200 px-1.5 rounded-full">PRO</span>
           </button>
 
-          <div class="border-t border-slate-200 my-2"></div>
+          <div class="border-t border-[#2a3042] my-2"></div>
           <div class="px-3 pb-1 text-[10px] font-semibold uppercase tracking-wider text-slate-400">Teaching Tools</div>
-          <button onclick="openPromptCritic(); toggleMobileSidebar(false);" class="w-full flex items-center gap-2.5 px-3 py-2 rounded-lg text-slate-600 hover:bg-slate-100 text-xs font-semibold transition cursor-pointer">
+          <button onclick="openPromptCritic(); toggleMobileSidebar(false);" class="w-full flex items-center gap-2.5 px-3 py-2 rounded-lg text-slate-400 hover:bg-[#1e2435] text-xs font-semibold transition cursor-pointer">
             <span class="text-sm">🔍</span> Prompt Critic
           </button>
-          <button onclick="if(isProFeature('prompt_builder')){showProGate('prompt_builder');return;} openPromptBuilder(); toggleMobileSidebar(false);" class="w-full flex items-center gap-2.5 px-3 py-2 rounded-lg text-slate-600 hover:bg-slate-100 text-xs font-semibold transition cursor-pointer">
+          <button onclick="if(isProFeature('prompt_builder')){showProGate('prompt_builder');return;} openPromptBuilder(); toggleMobileSidebar(false);" class="w-full flex items-center gap-2.5 px-3 py-2 rounded-lg text-slate-400 hover:bg-[#1e2435] text-xs font-semibold transition cursor-pointer">
             <span class="text-sm">🛠️</span> Prompt Builder <span class="pro-lock-inline ml-auto text-[9px] font-bold text-amber-600 bg-amber-50 border border-amber-200 px-1.5 rounded-full">PRO</span>
           </button>
-          <button onclick="if(isProFeature('coach')){showProGate('coach');return;} toggleCoachMode(true); quickPrompt(''); toggleMobileSidebar(false);" class="w-full flex items-center gap-2.5 px-3 py-2 rounded-lg text-slate-600 hover:bg-slate-100 text-xs font-semibold transition cursor-pointer">
+          <button onclick="if(isProFeature('coach')){showProGate('coach');return;} toggleCoachMode(true); quickPrompt(''); toggleMobileSidebar(false);" class="w-full flex items-center gap-2.5 px-3 py-2 rounded-lg text-slate-400 hover:bg-[#1e2435] text-xs font-semibold transition cursor-pointer">
             <span class="text-sm">🎓</span> Coach Mode <span class="pro-lock-inline ml-auto text-[9px] font-bold text-amber-600 bg-amber-50 border border-amber-200 px-1.5 rounded-full">PRO</span>
           </button>
         </div>
@@ -371,7 +373,7 @@
           <div id="sectionProjects" class="hidden space-y-2.5">
             <div class="flex items-center justify-between px-1">
               <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">Your Projects</span>
-              <button onclick="openCreateProjectModal()" class="text-xs font-semibold text-blue-600 hover:text-blue-700 flex items-center gap-1 cursor-pointer">
+              <button onclick="openCreateProjectModal()" class="text-xs font-semibold text-purple-400 hover:text-purple-300 flex items-center gap-1 cursor-pointer">
                 + New
               </button>
             </div>
@@ -382,36 +384,36 @@
           <div id="sectionSkills" class="hidden space-y-2.5">
             <div class="flex items-center justify-between px-1">
               <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">Trained Skills</span>
-              <button onclick="openSkillModal()" class="text-xs font-semibold text-blue-600 hover:text-blue-700 flex items-center gap-1 cursor-pointer">
+              <button onclick="openSkillModal()" class="text-xs font-semibold text-purple-400 hover:text-purple-300 flex items-center gap-1 cursor-pointer">
                 + Teach Skill
               </button>
             </div>
-            <p class="px-1 text-[11px] text-slate-500 leading-relaxed">
+            <p class="px-1 text-[11px] text-slate-400 leading-relaxed">
               Toggle a Skill on to teach Trinity a specific workflow, tone, or job rule.
             </p>
             <div id="skillsList" class="space-y-2"></div>
           </div>
 
           <!-- Sidebar Bottom Actions -->
-          <div class="border-t border-slate-200 mt-2 pt-2 space-y-0.5">
-            <button onclick="openChatHistoryPage(); toggleMobileSidebar(false);" class="w-full flex items-center gap-2.5 px-3 py-2 rounded-lg text-slate-600 hover:bg-slate-100 text-xs font-semibold transition cursor-pointer">
+          <div class="border-t border-[#2a3042] mt-2 pt-2 space-y-0.5">
+            <button onclick="openChatHistoryPage(); toggleMobileSidebar(false);" class="w-full flex items-center gap-2.5 px-3 py-2 rounded-lg text-slate-400 hover:bg-[#1e2435] text-xs font-semibold transition cursor-pointer">
               <span class="text-sm">💬</span> Chat History
             </button>
-            <button id="sidebarPricingLink" onclick="openPricingPage(); toggleMobileSidebar(false);" class="w-full flex items-center gap-2.5 px-3 py-2 rounded-lg text-slate-600 hover:bg-slate-100 text-xs font-semibold transition cursor-pointer">
+            <button id="sidebarPricingLink" onclick="openPricingPage(); toggleMobileSidebar(false);" class="w-full flex items-center gap-2.5 px-3 py-2 rounded-lg text-slate-400 hover:bg-[#1e2435] text-xs font-semibold transition cursor-pointer">
               <span class="text-sm">💎</span> Plans & Pricing
             </button>
-            <button onclick="openProfilePage(); toggleMobileSidebar(false);" class="w-full flex items-center gap-2.5 px-3 py-2 rounded-lg text-slate-600 hover:bg-slate-100 text-xs font-semibold transition cursor-pointer">
+            <button onclick="openProfilePage(); toggleMobileSidebar(false);" class="w-full flex items-center gap-2.5 px-3 py-2 rounded-lg text-slate-400 hover:bg-[#1e2435] text-xs font-semibold transition cursor-pointer">
               <span class="text-sm">👤</span> Profile
             </button>
-            <button onclick="openUsagePage(); toggleMobileSidebar(false);" class="w-full flex items-center gap-2.5 px-3 py-2 rounded-lg text-slate-600 hover:bg-slate-100 text-xs font-semibold transition cursor-pointer">
+            <button onclick="openUsagePage(); toggleMobileSidebar(false);" class="w-full flex items-center gap-2.5 px-3 py-2 rounded-lg text-slate-400 hover:bg-[#1e2435] text-xs font-semibold transition cursor-pointer">
               <span class="text-sm">📊</span> Usage
             </button>
           </div>
           <div class="flex items-center gap-1 pt-1">
-            <button onclick="openSettingsModal()" class="p-1.5 rounded-lg text-slate-500 hover:bg-slate-100 hover:text-slate-800 transition cursor-pointer" title="Settings & API Key">
+            <button onclick="openSettingsModal()" class="p-1.5 rounded-lg text-slate-400 hover:bg-[#1e2435] hover:text-slate-200 transition cursor-pointer" title="Settings & API Key">
               <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
             </button>
-            <button onclick="signOutUser()" class="p-1.5 rounded-lg text-slate-500 hover:bg-red-50 hover:text-red-600 transition cursor-pointer" title="Sign Out">
+            <button onclick="signOutUser()" class="p-1.5 rounded-lg text-slate-400 hover:bg-red-900/30 hover:text-red-600 transition cursor-pointer" title="Sign Out">
               <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1"/></svg>
             </button>
           </div>
@@ -419,65 +421,65 @@
       </aside>
 
       <!-- CENTER CONVERSATION COLUMN -->
-      <section id="centerColumn" class="flex-1 flex flex-col min-w-0 bg-white">
+      <section id="centerColumn" class="flex-1 flex flex-col min-w-0 bg-[#1a1f2e]">
 
         <!-- ===== PRICING PAGE VIEW (hidden by default) ===== -->
         <div id="pricingPageView" class="hidden flex-1 flex flex-col overflow-hidden">
-          <div class="h-13 px-4 border-b border-slate-200 flex items-center justify-between shrink-0">
+          <div class="h-13 px-4 border-b border-[#2a3042] flex items-center justify-between shrink-0">
             <div class="flex items-center gap-2.5">
-              <button onclick="toggleMobileSidebar(true)" class="lg:hidden p-1.5 rounded-lg text-slate-600 hover:bg-slate-100">
+              <button onclick="toggleMobileSidebar(true)" class="lg:hidden p-1.5 rounded-lg text-slate-400 hover:bg-[#1e2435]">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
               </button>
-              <h2 class="font-semibold text-sm text-slate-900">💎 Plans & Pricing</h2>
+              <h2 class="font-semibold text-sm text-slate-100">💎 Plans & Pricing</h2>
             </div>
-            <button onclick="closePricingPage()" class="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-medium text-slate-700 cursor-pointer">← Back to Chat</button>
+            <button onclick="closePricingPage()" class="px-3 py-1.5 rounded-lg bg-[#1e2435] hover:bg-[#2a3042] text-xs font-medium text-slate-300 cursor-pointer">← Back to Chat</button>
           </div>
 
           <div class="flex-1 overflow-y-auto px-4 py-8">
             <div class="max-w-3xl mx-auto text-center space-y-8">
               <!-- Pricing Header -->
               <div class="space-y-2">
-                <h1 class="text-2xl sm:text-3xl font-bold text-slate-900">Choose Your Plan</h1>
-                <p class="text-sm text-slate-500 max-w-lg mx-auto">Level up your AI skills with Trinity. Free gets you started — Pro unlocks everything.</p>
+                <h1 class="text-2xl sm:text-3xl font-bold text-slate-100">Choose Your Plan</h1>
+                <p class="text-sm text-slate-400 max-w-lg mx-auto">Level up your AI skills with Trinity. Free gets you started — Pro unlocks everything.</p>
               </div>
 
               <!-- Pricing Cards -->
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-2xl mx-auto">
 
                 <!-- FREE PLAN -->
-                <div class="relative rounded-2xl border-2 border-slate-200 bg-white p-6 text-left space-y-5 shadow-sm">
+                <div class="relative rounded-2xl border-2 border-[#2a3042] bg-[#1a1f2e] p-6 text-left space-y-5 shadow-sm">
                   <div class="space-y-1">
                     <div class="flex items-center gap-2">
                       <span class="text-lg">🆓</span>
-                      <h3 class="text-lg font-bold text-slate-900">Free</h3>
+                      <h3 class="text-lg font-bold text-slate-100">Free</h3>
                     </div>
                     <div class="flex items-baseline gap-1">
-                      <span class="text-3xl font-extrabold text-slate-900">$0</span>
+                      <span class="text-3xl font-extrabold text-slate-100">$0</span>
                       <span class="text-sm text-slate-400">/ forever</span>
                     </div>
-                    <p class="text-xs text-slate-500">Start learning AI for free. No credit card needed.</p>
+                    <p class="text-xs text-slate-400">Start learning AI for free. No credit card needed.</p>
                   </div>
 
                   <div class="space-y-2.5">
                     <div class="flex items-start gap-2.5">
                       <svg class="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                      <span class="text-xs text-slate-700"><strong>70 AI credits per day</strong></span>
+                      <span class="text-xs text-slate-300"><strong>70 AI credits per day</strong></span>
                     </div>
                     <div class="flex items-start gap-2.5">
                       <svg class="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                      <span class="text-xs text-slate-700">AI Chat with auto model fallback</span>
+                      <span class="text-xs text-slate-300">AI Chat with auto model fallback</span>
                     </div>
                     <div class="flex items-start gap-2.5">
                       <svg class="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                      <span class="text-xs text-slate-700">Prompt Critic (unlimited)</span>
+                      <span class="text-xs text-slate-300">Prompt Critic (unlimited)</span>
                     </div>
                     <div class="flex items-start gap-2.5">
                       <svg class="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                      <span class="text-xs text-slate-700">Chat history & conversations</span>
+                      <span class="text-xs text-slate-300">Chat history & conversations</span>
                     </div>
                     <div class="flex items-start gap-2.5">
                       <svg class="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                      <span class="text-xs text-slate-700">Access to free AI models</span>
+                      <span class="text-xs text-slate-300">Access to free AI models</span>
                     </div>
                     <div class="flex items-start gap-2.5">
                       <svg class="w-4 h-4 text-slate-300 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
@@ -493,68 +495,68 @@
                     </div>
                   </div>
 
-                  <button id="pricingFreeBtn" onclick="setTier('free'); closePricingPage();" class="w-full py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-sm transition cursor-pointer border border-slate-200">
+                  <button id="pricingFreeBtn" onclick="setTier('free'); closePricingPage();" class="w-full py-2.5 rounded-xl bg-[#1e2435] hover:bg-[#2a3042] text-slate-300 font-semibold text-sm transition cursor-pointer border border-[#2a3042]">
                     Current Plan
                   </button>
                 </div>
 
                 <!-- PRO PLAN -->
-                <div class="relative rounded-2xl border-2 border-blue-500 bg-gradient-to-b from-blue-50/60 to-white p-6 text-left space-y-5 shadow-lg shadow-blue-100/50">
+                <div class="relative rounded-2xl border-2 border-purple-500 bg-gradient-to-b from-[#111827] to-[#1a1f2e] p-6 text-left space-y-5 shadow-lg shadow-purple-900/30">
                   <!-- Popular badge -->
-                  <div class="absolute -top-3 left-1/2 -translate-x-1/2 px-3 py-0.5 rounded-full bg-blue-600 text-white text-[10px] font-bold uppercase tracking-wider shadow-sm">Most Popular</div>
+                  <div class="absolute -top-3 left-1/2 -translate-x-1/2 px-3 py-0.5 rounded-full bg-purple-600 text-white text-[10px] font-bold uppercase tracking-wider shadow-sm">Most Popular</div>
 
                   <div class="space-y-1">
                     <div class="flex items-center gap-2">
                       <span class="text-lg">🚀</span>
-                      <h3 class="text-lg font-bold text-slate-900">Pro</h3>
+                      <h3 class="text-lg font-bold text-slate-100">Pro</h3>
                     </div>
                     <div class="flex items-baseline gap-1">
-                      <span class="text-3xl font-extrabold text-blue-700">$9.99</span>
+                      <span class="text-3xl font-extrabold text-purple-300">$9.99</span>
                       <span class="text-sm text-slate-400">/ month</span>
                     </div>
-                    <p class="text-xs text-slate-500">Unlock every feature. Master AI with the full toolkit.</p>
+                    <p class="text-xs text-slate-400">Unlock every feature. Master AI with the full toolkit.</p>
                   </div>
 
                   <div class="space-y-2.5">
                     <div class="flex items-start gap-2.5">
-                      <svg class="w-4 h-4 text-blue-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                      <span class="text-xs text-slate-700"><strong>200 AI credits per day</strong></span>
+                      <svg class="w-4 h-4 text-purple-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                      <span class="text-xs text-slate-300"><strong>200 AI credits per day</strong></span>
                     </div>
                     <div class="flex items-start gap-2.5">
-                      <svg class="w-4 h-4 text-blue-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                      <span class="text-xs text-slate-700">Everything in Free, plus:</span>
+                      <svg class="w-4 h-4 text-purple-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                      <span class="text-xs text-slate-300">Everything in Free, plus:</span>
                     </div>
                     <div class="flex items-start gap-2.5">
-                      <svg class="w-4 h-4 text-blue-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                      <span class="text-xs text-slate-700">📚 Full Lesson Library (all categories)</span>
+                      <svg class="w-4 h-4 text-purple-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                      <span class="text-xs text-slate-300">📚 Full Lesson Library (all categories)</span>
                     </div>
                     <div class="flex items-start gap-2.5">
-                      <svg class="w-4 h-4 text-blue-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                      <span class="text-xs text-slate-700">📁 Projects & organized workspaces</span>
+                      <svg class="w-4 h-4 text-purple-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                      <span class="text-xs text-slate-300">📁 Projects & organized workspaces</span>
                     </div>
                     <div class="flex items-start gap-2.5">
-                      <svg class="w-4 h-4 text-blue-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                      <span class="text-xs text-slate-700">⚡ Skills & custom system prompts</span>
+                      <svg class="w-4 h-4 text-purple-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                      <span class="text-xs text-slate-300">⚡ Skills & custom system prompts</span>
                     </div>
                     <div class="flex items-start gap-2.5">
-                      <svg class="w-4 h-4 text-blue-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                      <span class="text-xs text-slate-700">🎨 Built-in Image Generator</span>
+                      <svg class="w-4 h-4 text-purple-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                      <span class="text-xs text-slate-300">🎨 Built-in Image Generator</span>
                     </div>
                     <div class="flex items-start gap-2.5">
-                      <svg class="w-4 h-4 text-blue-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                      <span class="text-xs text-slate-700">🛠️ Prompt Builder (guided creation)</span>
+                      <svg class="w-4 h-4 text-purple-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                      <span class="text-xs text-slate-300">🛠️ Prompt Builder (guided creation)</span>
                     </div>
                     <div class="flex items-start gap-2.5">
-                      <svg class="w-4 h-4 text-blue-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                      <span class="text-xs text-slate-700">🎓 Coach Mode (interactive tutoring)</span>
+                      <svg class="w-4 h-4 text-purple-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                      <span class="text-xs text-slate-300">🎓 Coach Mode (interactive tutoring)</span>
                     </div>
                     <div class="flex items-start gap-2.5">
-                      <svg class="w-4 h-4 text-blue-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                      <span class="text-xs text-slate-700">Priority access to premium models</span>
+                      <svg class="w-4 h-4 text-purple-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                      <span class="text-xs text-slate-300">Priority access to premium models</span>
                     </div>
                   </div>
 
-                  <button id="pricingProBtn" onclick="openCheckoutPage()" class="w-full py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm transition cursor-pointer shadow-sm shadow-blue-600/25">
+                  <button id="pricingProBtn" onclick="openCheckoutPage()" class="w-full py-2.5 rounded-xl bg-purple-600 hover:bg-purple-700 text-white font-semibold text-sm transition cursor-pointer shadow-sm shadow-purple-600/25">
                     Upgrade to Pro →
                   </button>
                 </div>
@@ -569,46 +571,46 @@
 
         <!-- ===== CHECKOUT PAGE VIEW (hidden by default) ===== -->
         <div id="checkoutPageView" class="hidden flex-1 flex flex-col overflow-hidden">
-          <div class="h-13 px-4 border-b border-slate-200 flex items-center justify-between shrink-0">
+          <div class="h-13 px-4 border-b border-[#2a3042] flex items-center justify-between shrink-0">
             <div class="flex items-center gap-2.5">
-              <button onclick="toggleMobileSidebar(true)" class="lg:hidden p-1.5 rounded-lg text-slate-600 hover:bg-slate-100">
+              <button onclick="toggleMobileSidebar(true)" class="lg:hidden p-1.5 rounded-lg text-slate-400 hover:bg-[#1e2435]">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
               </button>
-              <h2 class="font-semibold text-sm text-slate-900">🔒 Secure Checkout</h2>
+              <h2 class="font-semibold text-sm text-slate-100">🔒 Secure Checkout</h2>
             </div>
-            <button onclick="closeCheckoutPage()" class="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-medium text-slate-700 cursor-pointer">← Back</button>
+            <button onclick="closeCheckoutPage()" class="px-3 py-1.5 rounded-lg bg-[#1e2435] hover:bg-[#2a3042] text-xs font-medium text-slate-300 cursor-pointer">← Back</button>
           </div>
 
           <div class="flex-1 overflow-y-auto px-4 py-8">
             <div class="max-w-md mx-auto space-y-6">
 
               <!-- Order Summary Card -->
-              <div class="rounded-2xl border border-slate-200 bg-white p-5 space-y-4 shadow-sm">
-                <h3 class="text-sm font-bold text-slate-900">Order Summary</h3>
-                <div class="flex items-center justify-between py-3 border-y border-slate-100">
+              <div class="rounded-2xl border border-[#2a3042] bg-[#1a1f2e] p-5 space-y-4 shadow-sm">
+                <h3 class="text-sm font-bold text-slate-100">Order Summary</h3>
+                <div class="flex items-center justify-between py-3 border-y border-[#232838]">
                   <div class="flex items-center gap-3">
-                    <div class="w-10 h-10 rounded-xl bg-blue-100 text-blue-600 flex items-center justify-center text-lg">🚀</div>
+                    <div class="w-10 h-10 rounded-xl bg-purple-900/40 text-purple-400 flex items-center justify-center text-lg">🚀</div>
                     <div>
-                      <div class="text-sm font-semibold text-slate-900">Trinity Pro</div>
-                      <div class="text-xs text-slate-500">Monthly subscription</div>
+                      <div class="text-sm font-semibold text-slate-100">Trinity Pro</div>
+                      <div class="text-xs text-slate-400">Monthly subscription</div>
                     </div>
                   </div>
                   <div class="text-right">
-                    <div class="text-sm font-bold text-slate-900">$9.99</div>
+                    <div class="text-sm font-bold text-slate-100">$9.99</div>
                     <div class="text-[11px] text-slate-400">/month</div>
                   </div>
                 </div>
-                <div class="space-y-1.5 text-xs text-slate-600">
-                  <div class="flex items-center gap-2"><span class="text-blue-500">✓</span> 200 AI credits per day</div>
-                  <div class="flex items-center gap-2"><span class="text-blue-500">✓</span> Full Lesson Library</div>
-                  <div class="flex items-center gap-2"><span class="text-blue-500">✓</span> Projects & Skills</div>
-                  <div class="flex items-center gap-2"><span class="text-blue-500">✓</span> Prompt Builder & Coach Mode</div>
-                  <div class="flex items-center gap-2"><span class="text-blue-500">✓</span> Cancel anytime</div>
+                <div class="space-y-1.5 text-xs text-slate-400">
+                  <div class="flex items-center gap-2"><span class="text-purple-400">✓</span> 200 AI credits per day</div>
+                  <div class="flex items-center gap-2"><span class="text-purple-400">✓</span> Full Lesson Library</div>
+                  <div class="flex items-center gap-2"><span class="text-purple-400">✓</span> Projects & Skills</div>
+                  <div class="flex items-center gap-2"><span class="text-purple-400">✓</span> Prompt Builder & Coach Mode</div>
+                  <div class="flex items-center gap-2"><span class="text-purple-400">✓</span> Cancel anytime</div>
                 </div>
               </div>
 
               <!-- Stripe Checkout Button -->
-              <button id="stripeCheckoutBtn" onclick="startStripeCheckout()" class="w-full py-3.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm flex items-center justify-center gap-2 shadow-md shadow-blue-600/20 transition cursor-pointer">
+              <button id="stripeCheckoutBtn" onclick="startStripeCheckout()" class="w-full py-3.5 rounded-xl bg-purple-600 hover:bg-purple-700 text-white font-semibold text-sm flex items-center justify-center gap-2 shadow-md shadow-purple-600/20 transition cursor-pointer">
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
                 Pay $9.99/month — Subscribe Now
               </button>
@@ -634,25 +636,25 @@
 
         <!-- ===== LESSONS PAGE VIEW (hidden by default) ===== -->
         <div id="lessonsPageView" class="hidden flex-1 flex flex-col overflow-hidden">
-          <div class="h-13 px-4 border-b border-slate-200 flex items-center justify-between shrink-0">
+          <div class="h-13 px-4 border-b border-[#2a3042] flex items-center justify-between shrink-0">
             <div class="flex items-center gap-2.5">
-              <button onclick="toggleMobileSidebar(true)" class="lg:hidden p-1.5 rounded-lg text-slate-600 hover:bg-slate-100">
+              <button onclick="toggleMobileSidebar(true)" class="lg:hidden p-1.5 rounded-lg text-slate-400 hover:bg-[#1e2435]">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
               </button>
-              <h2 class="font-semibold text-sm text-slate-900">📚 Lesson Library</h2>
+              <h2 class="font-semibold text-sm text-slate-100">📚 Lesson Library</h2>
               <span id="lessonProgressBadge" class="px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-[11px] font-semibold"></span>
             </div>
-            <button onclick="closeLessonsPage()" class="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-medium text-slate-700 cursor-pointer">← Back to Chat</button>
+            <button onclick="closeLessonsPage()" class="px-3 py-1.5 rounded-lg bg-[#1e2435] hover:bg-[#2a3042] text-xs font-medium text-slate-300 cursor-pointer">← Back to Chat</button>
           </div>
 
           <!-- Category Filter Tabs -->
-          <div class="px-4 py-2.5 border-b border-slate-100 flex gap-1.5 overflow-x-auto shrink-0">
-            <button onclick="filterLessons('all')" data-cat="all" class="lesson-cat-tab px-3 py-1.5 rounded-full text-xs font-semibold bg-blue-600 text-white cursor-pointer whitespace-nowrap">All</button>
-            <button onclick="filterLessons('chat')" data-cat="chat" class="lesson-cat-tab px-3 py-1.5 rounded-full text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 cursor-pointer whitespace-nowrap">Chat / Writing</button>
-            <button onclick="filterLessons('image')" data-cat="image" class="lesson-cat-tab px-3 py-1.5 rounded-full text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 cursor-pointer whitespace-nowrap">Images</button>
-            <button onclick="filterLessons('video')" data-cat="video" class="lesson-cat-tab px-3 py-1.5 rounded-full text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 cursor-pointer whitespace-nowrap">Video</button>
-            <button onclick="filterLessons('code')" data-cat="code" class="lesson-cat-tab px-3 py-1.5 rounded-full text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 cursor-pointer whitespace-nowrap">Code</button>
-            <button onclick="filterLessons('general')" data-cat="general" class="lesson-cat-tab px-3 py-1.5 rounded-full text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 cursor-pointer whitespace-nowrap">General</button>
+          <div class="px-4 py-2.5 border-b border-[#232838] flex gap-1.5 overflow-x-auto shrink-0">
+            <button onclick="filterLessons('all')" data-cat="all" class="lesson-cat-tab px-3 py-1.5 rounded-full text-xs font-semibold bg-purple-600 text-white cursor-pointer whitespace-nowrap">All</button>
+            <button onclick="filterLessons('chat')" data-cat="chat" class="lesson-cat-tab px-3 py-1.5 rounded-full text-xs font-semibold bg-[#1e2435] text-slate-400 hover:bg-[#2a3042] cursor-pointer whitespace-nowrap">Chat / Writing</button>
+            <button onclick="filterLessons('image')" data-cat="image" class="lesson-cat-tab px-3 py-1.5 rounded-full text-xs font-semibold bg-[#1e2435] text-slate-400 hover:bg-[#2a3042] cursor-pointer whitespace-nowrap">Images</button>
+            <button onclick="filterLessons('video')" data-cat="video" class="lesson-cat-tab px-3 py-1.5 rounded-full text-xs font-semibold bg-[#1e2435] text-slate-400 hover:bg-[#2a3042] cursor-pointer whitespace-nowrap">Video</button>
+            <button onclick="filterLessons('code')" data-cat="code" class="lesson-cat-tab px-3 py-1.5 rounded-full text-xs font-semibold bg-[#1e2435] text-slate-400 hover:bg-[#2a3042] cursor-pointer whitespace-nowrap">Code</button>
+            <button onclick="filterLessons('general')" data-cat="general" class="lesson-cat-tab px-3 py-1.5 rounded-full text-xs font-semibold bg-[#1e2435] text-slate-400 hover:bg-[#2a3042] cursor-pointer whitespace-nowrap">General</button>
           </div>
 
           <!-- Lessons List -->
@@ -661,24 +663,24 @@
 
         <!-- ===== CHAT HISTORY PAGE VIEW (hidden by default) ===== -->
         <div id="chatHistoryPageView" class="hidden flex-1 flex flex-col overflow-hidden">
-          <div class="h-13 px-4 border-b border-slate-200 flex items-center justify-between shrink-0">
+          <div class="h-13 px-4 border-b border-[#2a3042] flex items-center justify-between shrink-0">
             <div class="flex items-center gap-2.5">
-              <button onclick="toggleMobileSidebar(true)" class="lg:hidden p-1.5 rounded-lg text-slate-600 hover:bg-slate-100">
+              <button onclick="toggleMobileSidebar(true)" class="lg:hidden p-1.5 rounded-lg text-slate-400 hover:bg-[#1e2435]">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
               </button>
-              <h2 class="font-semibold text-sm text-slate-900">💬 Chat History</h2>
+              <h2 class="font-semibold text-sm text-slate-100">💬 Chat History</h2>
             </div>
-            <button onclick="closeChatHistoryPage()" class="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-medium text-slate-700 cursor-pointer">← Back to Chat</button>
+            <button onclick="closeChatHistoryPage()" class="px-3 py-1.5 rounded-lg bg-[#1e2435] hover:bg-[#2a3042] text-xs font-medium text-slate-300 cursor-pointer">← Back to Chat</button>
           </div>
 
           <div class="flex-1 overflow-y-auto">
             <!-- Search & Actions Bar -->
-            <div class="px-4 py-3 border-b border-slate-100 flex items-center gap-2">
+            <div class="px-4 py-3 border-b border-[#232838] flex items-center gap-2">
               <div class="flex-1 relative">
                 <svg class="absolute left-2.5 top-1/2 -translate-y-1/2 w-3.5 h-3.5 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
-                <input id="chatHistorySearch" oninput="filterChatHistoryPage()" type="text" placeholder="Search chats..." class="w-full pl-8 pr-3 py-2 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500/30 focus:border-blue-400">
+                <input id="chatHistorySearch" oninput="filterChatHistoryPage()" type="text" placeholder="Search chats..." class="w-full pl-8 pr-3 py-2 rounded-xl bg-[#111827] border border-[#2a3042] text-xs text-slate-300 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-purple-500/30 focus:border-purple-500">
               </div>
-              <button onclick="startNewChat(true); closeChatHistoryPage();" class="shrink-0 px-3 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold transition cursor-pointer">+ New Chat</button>
+              <button onclick="startNewChat(true); closeChatHistoryPage();" class="shrink-0 px-3 py-2 rounded-xl bg-purple-600 hover:bg-purple-700 text-white text-xs font-semibold transition cursor-pointer">+ New Chat</button>
             </div>
 
             <!-- Chat List -->
@@ -690,67 +692,67 @@
 
         <!-- ===== PROFILE PAGE VIEW (hidden by default) ===== -->
         <div id="profilePageView" class="hidden flex-1 flex flex-col overflow-hidden">
-          <div class="h-13 px-4 border-b border-slate-200 flex items-center justify-between shrink-0">
+          <div class="h-13 px-4 border-b border-[#2a3042] flex items-center justify-between shrink-0">
             <div class="flex items-center gap-2.5">
-              <button onclick="toggleMobileSidebar(true)" class="lg:hidden p-1.5 rounded-lg text-slate-600 hover:bg-slate-100">
+              <button onclick="toggleMobileSidebar(true)" class="lg:hidden p-1.5 rounded-lg text-slate-400 hover:bg-[#1e2435]">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
               </button>
-              <h2 class="font-semibold text-sm text-slate-900">👤 My Profile</h2>
+              <h2 class="font-semibold text-sm text-slate-100">👤 My Profile</h2>
             </div>
-            <button onclick="closeProfilePage()" class="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-medium text-slate-700 cursor-pointer">← Back to Chat</button>
+            <button onclick="closeProfilePage()" class="px-3 py-1.5 rounded-lg bg-[#1e2435] hover:bg-[#2a3042] text-xs font-medium text-slate-300 cursor-pointer">← Back to Chat</button>
           </div>
 
           <div class="flex-1 overflow-y-auto px-4 py-6">
             <div class="max-w-lg mx-auto space-y-6">
 
               <!-- Avatar & Name Card -->
-              <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+              <div class="rounded-2xl border border-[#2a3042] bg-[#1a1f2e] p-6 shadow-sm">
                 <div class="flex items-center gap-4">
-                  <div id="profileAvatar" class="w-16 h-16 rounded-2xl bg-blue-600 text-white flex items-center justify-center text-2xl font-bold shrink-0">?</div>
+                  <div id="profileAvatar" class="w-16 h-16 rounded-2xl bg-purple-600 text-white flex items-center justify-center text-2xl font-bold shrink-0">?</div>
                   <div class="min-w-0">
-                    <h3 id="profileDisplayName" class="text-lg font-bold text-slate-900 truncate">User</h3>
-                    <p id="profileEmail" class="text-sm text-slate-500 truncate">Not signed in</p>
+                    <h3 id="profileDisplayName" class="text-lg font-bold text-slate-100 truncate">User</h3>
+                    <p id="profileEmail" class="text-sm text-slate-400 truncate">Not signed in</p>
                     <div class="flex items-center gap-2 mt-1.5">
-                      <span id="profileTierBadge" class="text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600 uppercase tracking-wider">Free</span>
-                      <span id="profileAccountType" class="text-[10px] font-medium px-2 py-0.5 rounded-full bg-blue-50 text-blue-600 border border-blue-100">Cloud</span>
+                      <span id="profileTierBadge" class="text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-[#1e2435] text-slate-400 uppercase tracking-wider">Free</span>
+                      <span id="profileAccountType" class="text-[10px] font-medium px-2 py-0.5 rounded-full bg-purple-900/30 text-purple-400 border border-purple-800/30">Cloud</span>
                     </div>
                   </div>
                 </div>
               </div>
 
               <!-- Learning Profile -->
-              <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm space-y-4">
+              <div class="rounded-2xl border border-[#2a3042] bg-[#1a1f2e] p-5 shadow-sm space-y-4">
                 <div class="flex items-center justify-between">
-                  <h4 class="font-semibold text-sm text-slate-900">Learning Profile</h4>
-                  <button onclick="document.getElementById('onboardingModal').classList.remove('hidden');" class="text-xs text-blue-600 hover:text-blue-700 font-medium cursor-pointer">Edit</button>
+                  <h4 class="font-semibold text-sm text-slate-100">Learning Profile</h4>
+                  <button onclick="document.getElementById('onboardingModal').classList.remove('hidden');" class="text-xs text-purple-400 hover:text-purple-300 font-medium cursor-pointer">Edit</button>
                 </div>
                 <div id="profileLearningInfo" class="space-y-3">
-                  <div class="flex items-center justify-between py-2 border-b border-slate-100">
-                    <span class="text-xs text-slate-500">Experience Level</span>
-                    <span id="profileExperience" class="text-xs font-medium text-slate-800">Not set</span>
+                  <div class="flex items-center justify-between py-2 border-b border-[#232838]">
+                    <span class="text-xs text-slate-400">Experience Level</span>
+                    <span id="profileExperience" class="text-xs font-medium text-slate-200">Not set</span>
                   </div>
-                  <div class="flex items-center justify-between py-2 border-b border-slate-100">
-                    <span class="text-xs text-slate-500">Learning Style</span>
-                    <span id="profileLearningStyle" class="text-xs font-medium text-slate-800">Not set</span>
+                  <div class="flex items-center justify-between py-2 border-b border-[#232838]">
+                    <span class="text-xs text-slate-400">Learning Style</span>
+                    <span id="profileLearningStyle" class="text-xs font-medium text-slate-200">Not set</span>
                   </div>
-                  <div class="flex items-center justify-between py-2 border-b border-slate-100">
-                    <span class="text-xs text-slate-500">Tools Used</span>
-                    <span id="profileTools" class="text-xs font-medium text-slate-800">None</span>
+                  <div class="flex items-center justify-between py-2 border-b border-[#232838]">
+                    <span class="text-xs text-slate-400">Tools Used</span>
+                    <span id="profileTools" class="text-xs font-medium text-slate-200">None</span>
                   </div>
                   <div class="flex items-center justify-between py-2">
-                    <span class="text-xs text-slate-500">Goals</span>
-                    <span id="profileGoals" class="text-xs font-medium text-slate-800">Not set</span>
+                    <span class="text-xs text-slate-400">Goals</span>
+                    <span id="profileGoals" class="text-xs font-medium text-slate-200">Not set</span>
                   </div>
                 </div>
               </div>
 
               <!-- Account Stats -->
-              <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm space-y-4">
-                <h4 class="font-semibold text-sm text-slate-900">Account Stats</h4>
+              <div class="rounded-2xl border border-[#2a3042] bg-[#1a1f2e] p-5 shadow-sm space-y-4">
+                <h4 class="font-semibold text-sm text-slate-100">Account Stats</h4>
                 <div class="grid grid-cols-2 gap-3">
-                  <div class="p-3 rounded-xl bg-blue-50 border border-blue-100 text-center">
-                    <div id="profileTotalChats" class="text-xl font-bold text-blue-700">0</div>
-                    <div class="text-[11px] text-blue-600 mt-0.5">Total Chats</div>
+                  <div class="p-3 rounded-xl bg-purple-900/30 border border-purple-800/30 text-center">
+                    <div id="profileTotalChats" class="text-xl font-bold text-purple-300">0</div>
+                    <div class="text-[11px] text-purple-400 mt-0.5">Total Chats</div>
                   </div>
                   <div class="p-3 rounded-xl bg-emerald-50 border border-emerald-100 text-center">
                     <div id="profileTotalMessages" class="text-xl font-bold text-emerald-700">0</div>
@@ -768,15 +770,15 @@
               </div>
 
               <!-- Quick Actions -->
-              <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm space-y-3">
-                <h4 class="font-semibold text-sm text-slate-900">Quick Actions</h4>
-                <button onclick="closeProfilePage(); openPricingPage();" class="w-full py-2.5 px-4 rounded-xl bg-blue-50 hover:bg-blue-100 text-blue-700 text-xs font-semibold text-left flex items-center gap-2 transition cursor-pointer">
+              <div class="rounded-2xl border border-[#2a3042] bg-[#1a1f2e] p-5 shadow-sm space-y-3">
+                <h4 class="font-semibold text-sm text-slate-100">Quick Actions</h4>
+                <button onclick="closeProfilePage(); openPricingPage();" class="w-full py-2.5 px-4 rounded-xl bg-purple-900/30 hover:bg-purple-900/40 text-purple-300 text-xs font-semibold text-left flex items-center gap-2 transition cursor-pointer">
                   <span>💎</span> View Plans & Pricing
                 </button>
                 <button onclick="closeProfilePage(); openUsagePage();" class="w-full py-2.5 px-4 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-700 text-xs font-semibold text-left flex items-center gap-2 transition cursor-pointer">
                   <span>📊</span> View Usage Stats
                 </button>
-                <button onclick="closeProfilePage(); openSettingsModal();" class="w-full py-2.5 px-4 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-700 text-xs font-semibold text-left flex items-center gap-2 transition cursor-pointer">
+                <button onclick="closeProfilePage(); openSettingsModal();" class="w-full py-2.5 px-4 rounded-xl bg-[#111827] hover:bg-[#1e2435] text-slate-300 text-xs font-semibold text-left flex items-center gap-2 transition cursor-pointer">
                   <span>⚙️</span> Workspace Settings
                 </button>
               </div>
@@ -787,32 +789,32 @@
 
         <!-- ===== USAGE PAGE VIEW (hidden by default) ===== -->
         <div id="usagePageView" class="hidden flex-1 flex flex-col overflow-hidden">
-          <div class="h-13 px-4 border-b border-slate-200 flex items-center justify-between shrink-0">
+          <div class="h-13 px-4 border-b border-[#2a3042] flex items-center justify-between shrink-0">
             <div class="flex items-center gap-2.5">
-              <button onclick="toggleMobileSidebar(true)" class="lg:hidden p-1.5 rounded-lg text-slate-600 hover:bg-slate-100">
+              <button onclick="toggleMobileSidebar(true)" class="lg:hidden p-1.5 rounded-lg text-slate-400 hover:bg-[#1e2435]">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
               </button>
-              <h2 class="font-semibold text-sm text-slate-900">📊 Usage</h2>
+              <h2 class="font-semibold text-sm text-slate-100">📊 Usage</h2>
             </div>
-            <button onclick="closeUsagePage()" class="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-medium text-slate-700 cursor-pointer">← Back to Chat</button>
+            <button onclick="closeUsagePage()" class="px-3 py-1.5 rounded-lg bg-[#1e2435] hover:bg-[#2a3042] text-xs font-medium text-slate-300 cursor-pointer">← Back to Chat</button>
           </div>
 
           <div class="flex-1 overflow-y-auto px-4 py-6">
             <div class="max-w-lg mx-auto space-y-6">
 
               <!-- Today's Credits -->
-              <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm space-y-4">
+              <div class="rounded-2xl border border-[#2a3042] bg-[#1a1f2e] p-5 shadow-sm space-y-4">
                 <div class="flex items-center justify-between">
-                  <h4 class="font-semibold text-sm text-slate-900">Today's Credits</h4>
-                  <span id="usageTierLabel" class="text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600 uppercase tracking-wider">Free</span>
+                  <h4 class="font-semibold text-sm text-slate-100">Today's Credits</h4>
+                  <span id="usageTierLabel" class="text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-[#1e2435] text-slate-400 uppercase tracking-wider">Free</span>
                 </div>
                 <div class="space-y-2">
                   <div class="flex justify-between text-sm">
-                    <span class="text-slate-600">Used</span>
-                    <span id="usageCreditsUsed" class="font-bold text-slate-900">0</span>
+                    <span class="text-slate-400">Used</span>
+                    <span id="usageCreditsUsed" class="font-bold text-slate-100">0</span>
                   </div>
-                  <div class="w-full h-3 rounded-full bg-slate-100 overflow-hidden">
-                    <div id="usageCreditBar" class="h-full rounded-full bg-blue-500 transition-all" style="width:0%"></div>
+                  <div class="w-full h-3 rounded-full bg-[#1e2435] overflow-hidden">
+                    <div id="usageCreditBar" class="h-full rounded-full bg-purple-900/300 transition-all" style="width:0%"></div>
                   </div>
                   <div class="flex justify-between text-xs text-slate-400">
                     <span>0 used</span>
@@ -823,55 +825,55 @@
               </div>
 
               <!-- Model Cost Reference -->
-              <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm space-y-4">
-                <h4 class="font-semibold text-sm text-slate-900">Credit Costs by Model</h4>
+              <div class="rounded-2xl border border-[#2a3042] bg-[#1a1f2e] p-5 shadow-sm space-y-4">
+                <h4 class="font-semibold text-sm text-slate-100">Credit Costs by Model</h4>
                 <div class="space-y-2">
-                  <div class="flex items-center justify-between py-1.5 border-b border-slate-50">
-                    <div class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-violet-500"></span><span class="text-xs text-slate-700">Claude Opus 4</span></div>
+                  <div class="flex items-center justify-between py-1.5 border-b border-[#1e2435]">
+                    <div class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-violet-500"></span><span class="text-xs text-slate-300">Claude Opus 4</span></div>
                     <span class="text-xs font-bold text-violet-600">10 credits</span>
                   </div>
-                  <div class="flex items-center justify-between py-1.5 border-b border-slate-50">
-                    <div class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-blue-500"></span><span class="text-xs text-slate-700">Claude Sonnet 4 / GPT-4o</span></div>
-                    <span class="text-xs font-bold text-blue-600">5 credits</span>
+                  <div class="flex items-center justify-between py-1.5 border-b border-[#1e2435]">
+                    <div class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-purple-900/300"></span><span class="text-xs text-slate-300">Claude Sonnet 4 / GPT-4o</span></div>
+                    <span class="text-xs font-bold text-purple-400">5 credits</span>
                   </div>
-                  <div class="flex items-center justify-between py-1.5 border-b border-slate-50">
-                    <div class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-sky-500"></span><span class="text-xs text-slate-700">Gemini 2.5 Pro</span></div>
+                  <div class="flex items-center justify-between py-1.5 border-b border-[#1e2435]">
+                    <div class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-sky-500"></span><span class="text-xs text-slate-300">Gemini 2.5 Pro</span></div>
                     <span class="text-xs font-bold text-sky-600">3 credits</span>
                   </div>
-                  <div class="flex items-center justify-between py-1.5 border-b border-slate-50">
-                    <div class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-teal-500"></span><span class="text-xs text-slate-700">DeepSeek V3 / Gemini Flash</span></div>
+                  <div class="flex items-center justify-between py-1.5 border-b border-[#1e2435]">
+                    <div class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-teal-500"></span><span class="text-xs text-slate-300">DeepSeek V3 / Gemini Flash</span></div>
                     <span class="text-xs font-bold text-teal-600">1 credit</span>
                   </div>
                   <div class="flex items-center justify-between py-1.5">
-                    <div class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-emerald-500"></span><span class="text-xs text-slate-700">Llama / Groq / Free Models</span></div>
+                    <div class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-emerald-500"></span><span class="text-xs text-slate-300">Llama / Groq / Free Models</span></div>
                     <span class="text-xs font-bold text-emerald-600">0 credits</span>
                   </div>
                 </div>
               </div>
 
               <!-- Plan Comparison -->
-              <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm space-y-4">
-                <h4 class="font-semibold text-sm text-slate-900">Plan Limits</h4>
+              <div class="rounded-2xl border border-[#2a3042] bg-[#1a1f2e] p-5 shadow-sm space-y-4">
+                <h4 class="font-semibold text-sm text-slate-100">Plan Limits</h4>
                 <div class="grid grid-cols-2 gap-3">
-                  <div class="p-4 rounded-xl border-2 border-slate-200 bg-slate-50 text-center space-y-1">
-                    <div class="text-xs font-bold text-slate-600 uppercase tracking-wider">Free</div>
-                    <div class="text-2xl font-extrabold text-slate-800">70</div>
-                    <div class="text-[11px] text-slate-500">credits / day</div>
+                  <div class="p-4 rounded-xl border-2 border-[#2a3042] bg-[#111827] text-center space-y-1">
+                    <div class="text-xs font-bold text-slate-400 uppercase tracking-wider">Free</div>
+                    <div class="text-2xl font-extrabold text-slate-200">70</div>
+                    <div class="text-[11px] text-slate-400">credits / day</div>
                   </div>
-                  <div class="p-4 rounded-xl border-2 border-blue-200 bg-blue-50 text-center space-y-1">
-                    <div class="text-xs font-bold text-blue-600 uppercase tracking-wider">Pro</div>
-                    <div class="text-2xl font-extrabold text-blue-700">200</div>
-                    <div class="text-[11px] text-blue-500">credits / day</div>
+                  <div class="p-4 rounded-xl border-2 border-purple-800 bg-purple-900/30 text-center space-y-1">
+                    <div class="text-xs font-bold text-purple-400 uppercase tracking-wider">Pro</div>
+                    <div class="text-2xl font-extrabold text-purple-300">200</div>
+                    <div class="text-[11px] text-purple-400">credits / day</div>
                   </div>
                 </div>
-                <button id="usageUpgradeBtn" onclick="closeUsagePage(); openPricingPage();" class="w-full py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm transition cursor-pointer">
+                <button id="usageUpgradeBtn" onclick="closeUsagePage(); openPricingPage();" class="w-full py-2.5 rounded-xl bg-purple-600 hover:bg-purple-700 text-white font-semibold text-sm transition cursor-pointer">
                   Upgrade to Pro — $9.99/mo
                 </button>
               </div>
 
               <!-- Session History -->
-              <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm space-y-4">
-                <h4 class="font-semibold text-sm text-slate-900">Recent Activity</h4>
+              <div class="rounded-2xl border border-[#2a3042] bg-[#1a1f2e] p-5 shadow-sm space-y-4">
+                <h4 class="font-semibold text-sm text-slate-100">Recent Activity</h4>
                 <div id="usageRecentActivity" class="space-y-2">
                   <p class="text-xs text-slate-400 italic">No activity yet today.</p>
                 </div>
@@ -885,22 +887,22 @@
         <div id="chatView" class="flex-1 flex flex-col overflow-hidden">
 
         <!-- Conversation Header -->
-        <div class="h-13 px-4 border-b border-slate-200 flex items-center justify-between shrink-0">
+        <div class="h-13 px-4 border-b border-[#2a3042] flex items-center justify-between shrink-0">
           <div class="flex items-center gap-2.5 min-w-0">
-            <button onclick="toggleMobileSidebar(true)" class="lg:hidden p-1.5 rounded-lg text-slate-600 hover:bg-slate-100">
+            <button onclick="toggleMobileSidebar(true)" class="lg:hidden p-1.5 rounded-lg text-slate-400 hover:bg-[#1e2435]">
               <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
             </button>
-            <h2 id="currentChatTitle" class="font-semibold text-sm text-slate-900 truncate">New Conversation</h2>
-            <span id="activeProjectBadge" class="hidden px-2 py-0.5 rounded-md bg-blue-50 text-blue-700 border border-blue-200 text-[11px] font-medium"></span>
+            <h2 id="currentChatTitle" class="font-semibold text-sm text-slate-100 truncate">New Conversation</h2>
+            <span id="activeProjectBadge" class="hidden px-2 py-0.5 rounded-md bg-purple-900/30 text-purple-300 border border-purple-800 text-[11px] font-medium"></span>
           </div>
 
           <div class="flex items-center gap-2">
             <!-- Active Skill Indicator Pill -->
-            <button onclick="switchSidebarSection('skills'); toggleMobileSidebar(true);" id="activeSkillHeaderPill" class="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-medium hover:bg-blue-100 transition cursor-pointer">
+            <button onclick="switchSidebarSection('skills'); toggleMobileSidebar(true);" id="activeSkillHeaderPill" class="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-purple-900/30 text-purple-300 text-xs font-medium hover:bg-purple-900/40 transition cursor-pointer">
               <span>Skill:</span>
               <strong id="activeSkillHeaderName">None</strong>
             </button>
-            <button onclick="toggleCodePreview()" id="toggleCanvasBtn" class="hidden px-2.5 py-1 rounded-lg border border-slate-200 text-xs font-medium text-slate-700 hover:bg-slate-50 cursor-pointer">
+            <button onclick="toggleCodePreview()" id="toggleCanvasBtn" class="hidden px-2.5 py-1 rounded-lg border border-[#2a3042] text-xs font-medium text-slate-300 hover:bg-[#111827] cursor-pointer">
               Code Preview
             </button>
           </div>
@@ -910,7 +912,7 @@
         <div id="messagesContainer" class="flex-1 overflow-y-auto px-4 sm:px-6 py-6 space-y-6">
           <!-- Empty Welcome State -->
           <div id="emptyChatHero" class="max-w-2xl mx-auto pt-8 sm:pt-14 text-center space-y-6">
-            <div class="w-14 h-14 rounded-2xl bg-blue-600 text-white flex items-center justify-center mx-auto shadow-lg shadow-blue-600/25">
+            <div class="w-14 h-14 rounded-2xl bg-purple-600 text-white flex items-center justify-center mx-auto shadow-lg shadow-purple-600/25">
               <svg class="w-8 h-8" viewBox="0 0 32 32" fill="none">
                 <ellipse cx="16" cy="16" rx="11" ry="4.5" transform="rotate(-30 16 16)" stroke="currentColor" stroke-width="2"/>
                 <ellipse cx="16" cy="16" rx="11" ry="4.5" transform="rotate(30 16 16)" stroke="currentColor" stroke-width="2"/>
@@ -919,8 +921,8 @@
               </svg>
             </div>
             <div class="space-y-2">
-              <h1 id="welcomeGreeting" class="text-2xl sm:text-3xl font-bold text-slate-900">Let's make you better at AI.</h1>
-              <p class="text-sm text-slate-500 max-w-md mx-auto">
+              <h1 id="welcomeGreeting" class="text-2xl sm:text-3xl font-bold text-slate-100">Let's make you better at AI.</h1>
+              <p class="text-sm text-slate-400 max-w-md mx-auto">
                 Trinity teaches you how to get the most out of every AI tool you use — from ChatGPT to Midjourney. Pick a mode to start.
               </p>
             </div>
@@ -931,12 +933,12 @@
         </div>
 
         <!-- UPGRADED CLAUDE-STYLE FLOATING COMPOSER BOX -->
-        <div class="px-3 sm:px-6 pb-2 pt-1 bg-gradient-to-t from-white via-white to-transparent shrink-0" style="padding-bottom: max(0.5rem, env(safe-area-inset-bottom))">
+        <div class="px-3 sm:px-6 pb-2 pt-1 bg-gradient-to-t from-[#0a0e1a] via-[#0a0e1a] to-transparent shrink-0" style="padding-bottom: max(0.5rem, env(safe-area-inset-bottom))">
           <div class="max-w-3xl mx-auto">
-            <div class="bg-white border border-slate-300/90 focus-within:border-blue-600 focus-within:ring-4 focus-within:ring-blue-50 rounded-2xl shadow-lg shadow-slate-200/60 transition-all duration-200">
+            <div class="bg-[#1a1f2e] border border-[#2a3042] focus-within:border-purple-600 focus-within:ring-4 focus-within:ring-purple-900/30 rounded-2xl shadow-lg shadow-black/20 transition-all duration-200">
               
               <!-- Top Context Strip inside Composer -->
-              <div class="px-3.5 pt-2.5 pb-1 flex flex-wrap items-center justify-between gap-2 border-b border-slate-100">
+              <div class="px-3.5 pt-2.5 pb-1 flex flex-wrap items-center justify-between gap-2 border-b border-[#232838]">
                 <div class="flex flex-wrap items-center gap-1.5">
                   <!-- Mode pill and web-research toggle removed from view per request;
                        routerModeLabel/webResearchLabel spans + cycleRouterMode()/toggleWebResearch()
@@ -958,21 +960,21 @@
                 <textarea id="promptInput" rows="2" placeholder="Ask Trinity to research anything, paste a credible URL, or run connected AI workflows..."
                   oninput="handlePromptInput(this)"
                   onkeydown="handlePromptKeydown(event)"
-                  class="w-full bg-transparent resize-none border-0 focus:outline-none text-sm text-slate-900 placeholder:text-slate-400 leading-relaxed max-h-44"></textarea>
+                  class="w-full bg-transparent resize-none border-0 focus:outline-none text-sm text-slate-100 placeholder:text-slate-400 leading-relaxed max-h-44"></textarea>
               </div>
 
               <!-- Bottom Action Toolbar -->
-              <div class="px-3 py-2 flex items-center justify-between bg-slate-50/70 rounded-b-2xl border-t border-slate-100">
+              <div class="px-3 py-2 flex items-center justify-between bg-[#111827]/70 rounded-b-2xl border-t border-[#232838]">
                 <div class="flex items-center gap-1.5">
                   <input id="attachFileInput" type="file" class="hidden" onchange="handleFileAttach(event)" />
-                  <button type="button" onclick="document.getElementById('attachFileInput').click()" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-medium text-slate-600 hover:bg-white hover:text-blue-600 border border-transparent hover:border-slate-200 transition cursor-pointer" title="Attach file (uploads to Supabase Storage when connected)">
+                  <button type="button" onclick="document.getElementById('attachFileInput').click()" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-medium text-slate-400 hover:bg-[#1a1f2e] hover:text-purple-400 border border-transparent hover:border-[#2a3042] transition cursor-pointer" title="Attach file (uploads to Supabase Storage when connected)">
                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.172 7l-6.586 6.586a2 2 0 102.828 2.828l6.414-6.586a4 4 0 00-5.656-5.656l-6.415 6.585a6 6 0 108.486 8.486L20.5 13"/></svg>
                     <span>Attach</span>
                   </button>
-                  <button type="button" onclick="openSkillModal()" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-medium text-slate-600 hover:bg-white hover:text-blue-600 border border-transparent hover:border-slate-200 transition cursor-pointer">
+                  <button type="button" onclick="openSkillModal()" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-medium text-slate-400 hover:bg-[#1a1f2e] hover:text-purple-400 border border-transparent hover:border-[#2a3042] transition cursor-pointer">
                     <span>+ Skill</span>
                   </button>
-                  <button type="button" onclick="openCreateProjectModal()" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-medium text-slate-600 hover:bg-white hover:text-blue-600 border border-transparent hover:border-slate-200 transition cursor-pointer">
+                  <button type="button" onclick="openCreateProjectModal()" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-medium text-slate-400 hover:bg-[#1a1f2e] hover:text-purple-400 border border-transparent hover:border-[#2a3042] transition cursor-pointer">
                     <span>+ Project</span>
                   </button>
                   <div id="attachedFileChip" class="hidden items-center gap-1 px-2 py-1 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-700 text-[11px] font-semibold">
@@ -986,7 +988,7 @@
                   <button id="stopStreamBtn" onclick="stopStreaming()" class="hidden px-3 py-1.5 rounded-xl bg-red-50 hover:bg-red-100 border border-red-200 text-red-600 text-xs font-semibold transition cursor-pointer">
                     Stop
                   </button>
-                  <button id="sendBtn" onclick="sendMessage()" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-xl bg-blue-600 hover:bg-blue-700 disabled:opacity-40 text-white text-xs font-semibold shadow-xs shadow-blue-600/20 transition cursor-pointer" title="Send Message">
+                  <button id="sendBtn" onclick="sendMessage()" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-xl bg-purple-600 hover:bg-purple-700 disabled:opacity-40 text-white text-xs font-semibold shadow-xs shadow-purple-600/20 transition cursor-pointer" title="Send Message">
                     <span>Send</span>
                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
                       <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M12 5l7 7-7 7" />
@@ -1001,18 +1003,18 @@
       </section>
 
       <!-- RIGHT SLIDE-OUT CODE PREVIEW CANVAS (Only opens when code is generated) -->
-      <aside id="codeCanvasPanel" class="hidden w-full lg:w-[46%] border-l border-slate-200 bg-slate-50 flex flex-col">
-        <div class="h-13 px-4 bg-white border-b border-slate-200 flex items-center justify-between">
+      <aside id="codeCanvasPanel" class="hidden w-full lg:w-[46%] border-l border-[#2a3042] bg-[#111827] flex flex-col">
+        <div class="h-13 px-4 bg-[#1a1f2e] border-b border-[#2a3042] flex items-center justify-between">
           <div class="flex items-center gap-2">
-            <span class="font-semibold text-xs text-slate-800">Live App Sandbox</span>
-            <span class="px-2 py-0.5 rounded bg-blue-50 text-blue-700 text-[10px] font-semibold">HTML/JS</span>
+            <span class="font-semibold text-xs text-slate-200">Live App Sandbox</span>
+            <span class="px-2 py-0.5 rounded bg-purple-900/30 text-purple-300 text-[10px] font-semibold">HTML/JS</span>
           </div>
           <div class="flex items-center gap-2">
-            <button onclick="copyCanvasCode()" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-medium text-slate-700 cursor-pointer">Copy Code</button>
-            <button onclick="toggleCodePreview(false)" class="p-1 text-slate-400 hover:text-slate-700 cursor-pointer">&times;</button>
+            <button onclick="copyCanvasCode()" class="px-2.5 py-1 rounded-lg bg-[#1e2435] hover:bg-[#2a3042] text-xs font-medium text-slate-300 cursor-pointer">Copy Code</button>
+            <button onclick="toggleCodePreview(false)" class="p-1 text-slate-400 hover:text-slate-300 cursor-pointer">&times;</button>
           </div>
         </div>
-        <iframe id="sandboxFrame" class="flex-1 w-full bg-white border-0" sandbox="allow-scripts"></iframe>
+        <iframe id="sandboxFrame" class="flex-1 w-full bg-[#1a1f2e] border-0" sandbox="allow-scripts"></iframe>
       </aside>
     </div>
   </div>
@@ -1023,131 +1025,131 @@
 
   <!-- SKILL BUILDER MODAL -->
   <div id="skillModal" class="hidden fixed inset-0 z-50 bg-slate-900/40 flex items-center justify-center p-4">
-    <div class="bg-white rounded-2xl border border-slate-200 shadow-2xl max-w-lg w-full p-6 space-y-4">
+    <div class="bg-[#1a1f2e] rounded-2xl border border-[#2a3042] shadow-2xl max-w-lg w-full p-6 space-y-4">
       <div class="flex items-center justify-between">
-        <h3 class="font-bold text-base text-slate-900">Teach Trinity a New Skill</h3>
-        <button onclick="closeModal('skillModal')" class="text-slate-400 hover:text-slate-700 text-xl leading-none">&times;</button>
+        <h3 class="font-bold text-base text-slate-100">Teach Trinity a New Skill</h3>
+        <button onclick="closeModal('skillModal')" class="text-slate-400 hover:text-slate-300 text-xl leading-none">&times;</button>
       </div>
-      <p class="text-xs text-slate-500">
+      <p class="text-xs text-slate-400">
         Skills give Trinity specialized instructions, workflows, or formatting rules whenever activated.
       </p>
       <div class="space-y-3">
         <div>
-          <label class="block text-xs font-semibold text-slate-700 mb-1">Skill Name</label>
+          <label class="block text-xs font-semibold text-slate-300 mb-1">Skill Name</label>
           <input id="skillNameInput" type="text" placeholder="e.g., Strict Essay Coach, AP Bio Tutor, Clean Coder"
-            class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-blue-600" />
+            class="w-full px-3.5 py-2 rounded-xl border border-[#2a3042] text-sm focus:outline-none focus:border-purple-600" />
         </div>
         <div>
-          <label class="block text-xs font-semibold text-slate-700 mb-1">Job Instructions &amp; Rules</label>
+          <label class="block text-xs font-semibold text-slate-300 mb-1">Job Instructions &amp; Rules</label>
           <textarea id="skillInstructionsInput" rows="5" placeholder="Describe exact steps, tone, and rules Trinity must follow when this Skill is turned on..."
-            class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-blue-600"></textarea>
+            class="w-full px-3.5 py-2 rounded-xl border border-[#2a3042] text-sm focus:outline-none focus:border-purple-600"></textarea>
         </div>
       </div>
       <div class="flex justify-end gap-2 pt-2">
-        <button onclick="closeModal('skillModal')" class="px-4 py-2 rounded-xl text-xs font-semibold text-slate-600 hover:bg-slate-100 cursor-pointer">Cancel</button>
-        <button onclick="saveNewSkill()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-blue-600 hover:bg-blue-700 text-white cursor-pointer">Save &amp; Activate Skill</button>
+        <button onclick="closeModal('skillModal')" class="px-4 py-2 rounded-xl text-xs font-semibold text-slate-400 hover:bg-[#1e2435] cursor-pointer">Cancel</button>
+        <button onclick="saveNewSkill()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-purple-600 hover:bg-purple-700 text-white cursor-pointer">Save &amp; Activate Skill</button>
       </div>
     </div>
   </div>
 
   <!-- CREATE PROJECT MODAL -->
   <div id="projectModal" class="hidden fixed inset-0 z-50 bg-slate-900/40 flex items-center justify-center p-4">
-    <div class="bg-white rounded-2xl border border-slate-200 shadow-2xl max-w-md w-full p-6 space-y-4">
+    <div class="bg-[#1a1f2e] rounded-2xl border border-[#2a3042] shadow-2xl max-w-md w-full p-6 space-y-4">
       <div class="flex items-center justify-between">
-        <h3 class="font-bold text-base text-slate-900">Create New Project</h3>
-        <button onclick="closeModal('projectModal')" class="text-slate-400 hover:text-slate-700 text-xl leading-none">&times;</button>
+        <h3 class="font-bold text-base text-slate-100">Create New Project</h3>
+        <button onclick="closeModal('projectModal')" class="text-slate-400 hover:text-slate-300 text-xl leading-none">&times;</button>
       </div>
       <div class="space-y-3">
         <div>
-          <label class="block text-xs font-semibold text-slate-700 mb-1">Project Title</label>
+          <label class="block text-xs font-semibold text-slate-300 mb-1">Project Title</label>
           <input id="projectTitleInput" type="text" placeholder="e.g., Biology Research, Portfolio Website"
-            class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-blue-600" />
+            class="w-full px-3.5 py-2 rounded-xl border border-[#2a3042] text-sm focus:outline-none focus:border-purple-600" />
         </div>
         <div>
-          <label class="block text-xs font-semibold text-slate-700 mb-1">Project Context / Goal (Optional)</label>
+          <label class="block text-xs font-semibold text-slate-300 mb-1">Project Context / Goal (Optional)</label>
           <textarea id="projectContextInput" rows="3" placeholder="Background notes Trinity should always keep in mind inside this project..."
-            class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-blue-600"></textarea>
+            class="w-full px-3.5 py-2 rounded-xl border border-[#2a3042] text-sm focus:outline-none focus:border-purple-600"></textarea>
         </div>
       </div>
       <div class="flex justify-end gap-2 pt-2">
-        <button onclick="closeModal('projectModal')" class="px-4 py-2 rounded-xl text-xs font-semibold text-slate-600 hover:bg-slate-100 cursor-pointer">Cancel</button>
-        <button onclick="createNewProject()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-blue-600 hover:bg-blue-700 text-white cursor-pointer">Create Project</button>
+        <button onclick="closeModal('projectModal')" class="px-4 py-2 rounded-xl text-xs font-semibold text-slate-400 hover:bg-[#1e2435] cursor-pointer">Cancel</button>
+        <button onclick="createNewProject()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-purple-600 hover:bg-purple-700 text-white cursor-pointer">Create Project</button>
       </div>
     </div>
   </div>
 
   <!-- SETTINGS MODAL -->
   <div id="settingsModal" class="hidden fixed inset-0 z-50 bg-slate-900/40 flex items-center justify-center p-4">
-    <div class="bg-white rounded-2xl border border-slate-200 shadow-2xl max-w-md w-full p-6 space-y-4">
+    <div class="bg-[#1a1f2e] rounded-2xl border border-[#2a3042] shadow-2xl max-w-md w-full p-6 space-y-4">
       <div class="flex items-center justify-between">
-        <h3 class="font-bold text-base text-slate-900">Workspace Settings</h3>
-        <button onclick="closeModal('settingsModal')" class="text-slate-400 hover:text-slate-700 text-xl leading-none">&times;</button>
+        <h3 class="font-bold text-base text-slate-100">Workspace Settings</h3>
+        <button onclick="closeModal('settingsModal')" class="text-slate-400 hover:text-slate-300 text-xl leading-none">&times;</button>
       </div>
       <div class="space-y-3">
         <!-- Supabase Cloud Sync -->
-        <div class="p-3.5 rounded-xl border border-blue-200 bg-blue-50/50 space-y-2.5">
+        <div class="p-3.5 rounded-xl border border-purple-800 bg-purple-900/30/50 space-y-2.5">
           <div class="flex items-center justify-between">
             <div class="flex items-center gap-2">
               <span class="w-6 h-6 rounded-md bg-emerald-500 text-white font-bold text-[10px] flex items-center justify-center">SB</span>
-              <span class="font-semibold text-xs text-slate-900">Supabase Cloud Sync</span>
+              <span class="font-semibold text-xs text-slate-100">Supabase Cloud Sync</span>
             </div>
-            <span id="supaStatusPill" class="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-slate-200 text-slate-600">Not configured</span>
+            <span id="supaStatusPill" class="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-slate-200 text-slate-400">Not configured</span>
           </div>
           <div>
-            <label class="block text-[11px] font-semibold text-slate-700 mb-1">Project URL</label>
+            <label class="block text-[11px] font-semibold text-slate-300 mb-1">Project URL</label>
             <input id="supaUrlInput" type="text" placeholder="https://xxxxx.supabase.co"
-              class="w-full px-3 py-1.5 rounded-lg border border-slate-300 text-xs focus:outline-none focus:border-blue-600" />
+              class="w-full px-3 py-1.5 rounded-lg border border-[#2a3042] text-xs focus:outline-none focus:border-purple-600" />
           </div>
           <div>
-            <label class="block text-[11px] font-semibold text-slate-700 mb-1">Anon (Public) Key</label>
+            <label class="block text-[11px] font-semibold text-slate-300 mb-1">Anon (Public) Key</label>
             <input id="supaKeyInput" type="password" placeholder="eyJhbGciOi..."
-              class="w-full px-3 py-1.5 rounded-lg border border-slate-300 text-xs focus:outline-none focus:border-blue-600" />
+              class="w-full px-3 py-1.5 rounded-lg border border-[#2a3042] text-xs focus:outline-none focus:border-purple-600" />
           </div>
-          <p class="text-[10px] text-slate-500 leading-snug">Found in Supabase Dashboard → Project Settings → API. The anon key is safe to ship in client code (RLS protects data).</p>
+          <p class="text-[10px] text-slate-400 leading-snug">Found in Supabase Dashboard → Project Settings → API. The anon key is safe to ship in client code (RLS protects data).</p>
         </div>
 
         <div>
-          <label class="block text-xs font-semibold text-slate-700 mb-1">AI API Key <span class="text-slate-400 font-normal">(optional — unlocks premium models)</span></label>
+          <label class="block text-xs font-semibold text-slate-300 mb-1">AI API Key <span class="text-slate-400 font-normal">(optional — unlocks premium models)</span></label>
           <input id="apiKeyInput" type="password" placeholder="sk-or-... / sk-... / sk-ant-... / gsk_... / AIzaSy..."
-            class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-blue-600"
+            class="w-full px-3.5 py-2 rounded-xl border border-[#2a3042] text-sm focus:outline-none focus:border-purple-600"
             oninput="updateModelSelector()" />
           <p class="text-[11px] text-slate-400 mt-1">Supports: OpenRouter (sk-or-), OpenAI (sk-), Anthropic (sk-ant-), Groq (gsk_), Gemini (AIza). Free without a key.</p>
         </div>
         <div id="modelSelectorContainer" class="hidden">
-          <label class="block text-xs font-semibold text-slate-700 mb-1">Premium Model</label>
+          <label class="block text-xs font-semibold text-slate-300 mb-1">Premium Model</label>
           <select id="premiumModelSelect"
-            class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-blue-600 bg-white">
+            class="w-full px-3.5 py-2 rounded-xl border border-[#2a3042] text-sm focus:outline-none focus:border-purple-600 bg-[#1a1f2e]">
           </select>
           <p class="text-[11px] text-slate-400 mt-1" id="modelCostHint"></p>
         </div>
         <div>
-          <label class="block text-xs font-semibold text-slate-700 mb-1">Google API Client ID <span class="text-slate-400 font-normal">(optional — enables real Google Docs/Sheets/Slides integration)</span></label>
+          <label class="block text-xs font-semibold text-slate-300 mb-1">Google API Client ID <span class="text-slate-400 font-normal">(optional — enables real Google Docs/Sheets/Slides integration)</span></label>
           <input id="googleClientIdInput" type="text" placeholder="123456789-xxxxxxxxx.apps.googleusercontent.com"
-            class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-blue-600" />
+            class="w-full px-3.5 py-2 rounded-xl border border-[#2a3042] text-sm focus:outline-none focus:border-purple-600" />
           <p class="text-[11px] text-slate-400 mt-1">From Google Cloud Console → APIs → Credentials → OAuth Client ID. When set, Trinity creates docs directly in your Drive.</p>
         </div>
         <!-- Plan & Credits -->
         <div class="p-3.5 rounded-xl border border-indigo-200 bg-indigo-50/50 space-y-2.5">
           <div class="flex items-center justify-between">
-            <span class="font-semibold text-xs text-slate-900">Plan & Credits</span>
-            <span id="settingsTierPill" class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-slate-200 text-slate-600 uppercase tracking-wider">Free</span>
+            <span class="font-semibold text-xs text-slate-100">Plan & Credits</span>
+            <span id="settingsTierPill" class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-slate-200 text-slate-400 uppercase tracking-wider">Free</span>
           </div>
           <div class="flex gap-2">
-            <button onclick="setTier('free')" id="tierBtnFree" class="flex-1 p-2.5 rounded-lg border-2 border-slate-300 bg-white text-center cursor-pointer hover:border-blue-400 transition">
-              <div class="text-xs font-bold text-slate-800">Free</div>
-              <div class="text-[10px] text-slate-500 mt-0.5">70 credits/day</div>
+            <button onclick="setTier('free')" id="tierBtnFree" class="flex-1 p-2.5 rounded-lg border-2 border-[#2a3042] bg-[#1a1f2e] text-center cursor-pointer hover:border-purple-500 transition">
+              <div class="text-xs font-bold text-slate-200">Free</div>
+              <div class="text-[10px] text-slate-400 mt-0.5">70 credits/day</div>
               <div class="text-[10px] text-slate-400 mt-0.5">AI Chat only</div>
             </button>
-            <button onclick="setTier('pro')" id="tierBtnPro" class="flex-1 p-2.5 rounded-lg border-2 border-slate-300 bg-white text-center cursor-pointer hover:border-blue-400 transition">
-              <div class="text-xs font-bold text-blue-700">Pro</div>
-              <div class="text-[10px] text-blue-600 mt-0.5">200 credits/day</div>
+            <button onclick="setTier('pro')" id="tierBtnPro" class="flex-1 p-2.5 rounded-lg border-2 border-[#2a3042] bg-[#1a1f2e] text-center cursor-pointer hover:border-purple-500 transition">
+              <div class="text-xs font-bold text-purple-300">Pro</div>
+              <div class="text-[10px] text-purple-400 mt-0.5">200 credits/day</div>
               <div class="text-[10px] text-slate-400 mt-0.5">Everything unlocked</div>
             </button>
           </div>
           <div id="creditsMeter" class="space-y-1">
             <div class="flex justify-between text-[11px]">
-              <span class="text-slate-600">Today's credits</span>
-              <span id="settingsCreditsLabel" class="font-semibold text-slate-800">70/70</span>
+              <span class="text-slate-400">Today's credits</span>
+              <span id="settingsCreditsLabel" class="font-semibold text-slate-200">70/70</span>
             </div>
             <div class="w-full h-1.5 rounded-full bg-slate-200 overflow-hidden">
               <div id="settingsCreditBar" class="h-full rounded-full bg-emerald-500 transition-all" style="width:100%"></div>
@@ -1156,13 +1158,13 @@
           </div>
         </div>
 
-        <div class="p-3 rounded-xl bg-blue-50 border border-blue-100 text-xs text-blue-800">
+        <div class="p-3 rounded-xl bg-purple-900/30 border border-purple-800/30 text-xs text-purple-300">
           <strong>Silent Background Learning:</strong> Trinity has learned <span id="settingsLearnedCount">0</span> contextual facts from your conversations to tailor future answers.
         </div>
       </div>
       <div class="flex justify-end gap-2 pt-2">
-        <button onclick="closeModal('settingsModal')" class="px-4 py-2 rounded-xl text-xs font-semibold text-slate-600 hover:bg-slate-100 cursor-pointer">Close</button>
-        <button onclick="saveSettings()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-blue-600 hover:bg-blue-700 text-white cursor-pointer">Save Settings</button>
+        <button onclick="closeModal('settingsModal')" class="px-4 py-2 rounded-xl text-xs font-semibold text-slate-400 hover:bg-[#1e2435] cursor-pointer">Close</button>
+        <button onclick="saveSettings()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-purple-600 hover:bg-purple-700 text-white cursor-pointer">Save Settings</button>
       </div>
     </div>
   </div>
@@ -1171,10 +1173,10 @@
   <!-- ONBOARDING SURVEY MODAL (shown on first-ever login)       -->
   <!-- ========================================================= -->
   <div id="onboardingModal" class="hidden fixed inset-0 z-[60] bg-slate-900/60 flex items-center justify-center p-4">
-    <div class="bg-white rounded-2xl border border-slate-200 shadow-2xl max-w-lg w-full max-h-[90vh] overflow-y-auto">
+    <div class="bg-[#1a1f2e] rounded-2xl border border-[#2a3042] shadow-2xl max-w-lg w-full max-h-[90vh] overflow-y-auto">
       <div class="p-6 space-y-5">
         <div class="text-center space-y-1.5">
-          <div class="w-12 h-12 rounded-2xl bg-blue-600 text-white flex items-center justify-center mx-auto">
+          <div class="w-12 h-12 rounded-2xl bg-purple-600 text-white flex items-center justify-center mx-auto">
             <svg class="w-7 h-7" viewBox="0 0 32 32" fill="none">
               <ellipse cx="16" cy="16" rx="11" ry="4.5" transform="rotate(-30 16 16)" stroke="currentColor" stroke-width="2"/>
               <ellipse cx="16" cy="16" rx="11" ry="4.5" transform="rotate(30 16 16)" stroke="currentColor" stroke-width="2"/>
@@ -1182,63 +1184,63 @@
               <circle cx="16" cy="16" r="2.6" fill="currentColor"/>
             </svg>
           </div>
-          <h2 class="text-xl font-bold text-slate-900">Welcome to Trinity</h2>
-          <p class="text-xs text-slate-500">A quick 30 seconds so I can teach you in the right way.</p>
+          <h2 class="text-xl font-bold text-slate-100">Welcome to Trinity</h2>
+          <p class="text-xs text-slate-400">A quick 30 seconds so I can teach you in the right way.</p>
         </div>
 
         <!-- Q1 Experience -->
         <div class="space-y-1.5">
-          <label class="block text-xs font-semibold text-slate-700">How much AI have you used?</label>
+          <label class="block text-xs font-semibold text-slate-300">How much AI have you used?</label>
           <div class="grid grid-cols-3 gap-1.5" data-survey-group="experience">
-            <button data-value="new" onclick="pickSurveyAnswer('experience', 'new', this, false)" class="survey-opt px-2 py-2 rounded-xl border border-slate-300 text-[11px] font-semibold text-slate-700 hover:bg-blue-50 hover:border-blue-400 transition cursor-pointer">Brand new</button>
-            <button data-value="some" onclick="pickSurveyAnswer('experience', 'some', this, false)" class="survey-opt px-2 py-2 rounded-xl border border-slate-300 text-[11px] font-semibold text-slate-700 hover:bg-blue-50 hover:border-blue-400 transition cursor-pointer">Some use</button>
-            <button data-value="experienced" onclick="pickSurveyAnswer('experience', 'experienced', this, false)" class="survey-opt px-2 py-2 rounded-xl border border-slate-300 text-[11px] font-semibold text-slate-700 hover:bg-blue-50 hover:border-blue-400 transition cursor-pointer">Experienced</button>
+            <button data-value="new" onclick="pickSurveyAnswer('experience', 'new', this, false)" class="survey-opt px-2 py-2 rounded-xl border border-[#2a3042] text-[11px] font-semibold text-slate-300 hover:bg-purple-900/30 hover:border-purple-500 transition cursor-pointer">Brand new</button>
+            <button data-value="some" onclick="pickSurveyAnswer('experience', 'some', this, false)" class="survey-opt px-2 py-2 rounded-xl border border-[#2a3042] text-[11px] font-semibold text-slate-300 hover:bg-purple-900/30 hover:border-purple-500 transition cursor-pointer">Some use</button>
+            <button data-value="experienced" onclick="pickSurveyAnswer('experience', 'experienced', this, false)" class="survey-opt px-2 py-2 rounded-xl border border-[#2a3042] text-[11px] font-semibold text-slate-300 hover:bg-purple-900/30 hover:border-purple-500 transition cursor-pointer">Experienced</button>
           </div>
         </div>
 
         <!-- Q2 Tools -->
         <div class="space-y-1.5">
-          <label class="block text-xs font-semibold text-slate-700">Which AI tools do you use? (tap all that apply)</label>
+          <label class="block text-xs font-semibold text-slate-300">Which AI tools do you use? (tap all that apply)</label>
           <div class="flex flex-wrap gap-1.5" data-survey-group="tools">
-            <button data-value="chatgpt" onclick="pickSurveyAnswer('tools', 'chatgpt', this, true)" class="survey-opt px-2.5 py-1 rounded-full border border-slate-300 text-[11px] font-semibold text-slate-700 hover:bg-blue-50 hover:border-blue-400 transition cursor-pointer">ChatGPT</button>
-            <button data-value="gemini" onclick="pickSurveyAnswer('tools', 'gemini', this, true)" class="survey-opt px-2.5 py-1 rounded-full border border-slate-300 text-[11px] font-semibold text-slate-700 hover:bg-blue-50 hover:border-blue-400 transition cursor-pointer">Gemini</button>
-            <button data-value="claude" onclick="pickSurveyAnswer('tools', 'claude', this, true)" class="survey-opt px-2.5 py-1 rounded-full border border-slate-300 text-[11px] font-semibold text-slate-700 hover:bg-blue-50 hover:border-blue-400 transition cursor-pointer">Claude</button>
-            <button data-value="midjourney" onclick="pickSurveyAnswer('tools', 'midjourney', this, true)" class="survey-opt px-2.5 py-1 rounded-full border border-slate-300 text-[11px] font-semibold text-slate-700 hover:bg-blue-50 hover:border-blue-400 transition cursor-pointer">Midjourney</button>
-            <button data-value="dalle" onclick="pickSurveyAnswer('tools', 'dalle', this, true)" class="survey-opt px-2.5 py-1 rounded-full border border-slate-300 text-[11px] font-semibold text-slate-700 hover:bg-blue-50 hover:border-blue-400 transition cursor-pointer">DALL·E</button>
-            <button data-value="runway" onclick="pickSurveyAnswer('tools', 'runway', this, true)" class="survey-opt px-2.5 py-1 rounded-full border border-slate-300 text-[11px] font-semibold text-slate-700 hover:bg-blue-50 hover:border-blue-400 transition cursor-pointer">Runway</button>
-            <button data-value="sora" onclick="pickSurveyAnswer('tools', 'sora', this, true)" class="survey-opt px-2.5 py-1 rounded-full border border-slate-300 text-[11px] font-semibold text-slate-700 hover:bg-blue-50 hover:border-blue-400 transition cursor-pointer">Sora</button>
-            <button data-value="higgsfield" onclick="pickSurveyAnswer('tools', 'higgsfield', this, true)" class="survey-opt px-2.5 py-1 rounded-full border border-slate-300 text-[11px] font-semibold text-slate-700 hover:bg-blue-50 hover:border-blue-400 transition cursor-pointer">Higgsfield</button>
-            <button data-value="suno" onclick="pickSurveyAnswer('tools', 'suno', this, true)" class="survey-opt px-2.5 py-1 rounded-full border border-slate-300 text-[11px] font-semibold text-slate-700 hover:bg-blue-50 hover:border-blue-400 transition cursor-pointer">Suno</button>
+            <button data-value="chatgpt" onclick="pickSurveyAnswer('tools', 'chatgpt', this, true)" class="survey-opt px-2.5 py-1 rounded-full border border-[#2a3042] text-[11px] font-semibold text-slate-300 hover:bg-purple-900/30 hover:border-purple-500 transition cursor-pointer">ChatGPT</button>
+            <button data-value="gemini" onclick="pickSurveyAnswer('tools', 'gemini', this, true)" class="survey-opt px-2.5 py-1 rounded-full border border-[#2a3042] text-[11px] font-semibold text-slate-300 hover:bg-purple-900/30 hover:border-purple-500 transition cursor-pointer">Gemini</button>
+            <button data-value="claude" onclick="pickSurveyAnswer('tools', 'claude', this, true)" class="survey-opt px-2.5 py-1 rounded-full border border-[#2a3042] text-[11px] font-semibold text-slate-300 hover:bg-purple-900/30 hover:border-purple-500 transition cursor-pointer">Claude</button>
+            <button data-value="midjourney" onclick="pickSurveyAnswer('tools', 'midjourney', this, true)" class="survey-opt px-2.5 py-1 rounded-full border border-[#2a3042] text-[11px] font-semibold text-slate-300 hover:bg-purple-900/30 hover:border-purple-500 transition cursor-pointer">Midjourney</button>
+            <button data-value="dalle" onclick="pickSurveyAnswer('tools', 'dalle', this, true)" class="survey-opt px-2.5 py-1 rounded-full border border-[#2a3042] text-[11px] font-semibold text-slate-300 hover:bg-purple-900/30 hover:border-purple-500 transition cursor-pointer">DALL·E</button>
+            <button data-value="runway" onclick="pickSurveyAnswer('tools', 'runway', this, true)" class="survey-opt px-2.5 py-1 rounded-full border border-[#2a3042] text-[11px] font-semibold text-slate-300 hover:bg-purple-900/30 hover:border-purple-500 transition cursor-pointer">Runway</button>
+            <button data-value="sora" onclick="pickSurveyAnswer('tools', 'sora', this, true)" class="survey-opt px-2.5 py-1 rounded-full border border-[#2a3042] text-[11px] font-semibold text-slate-300 hover:bg-purple-900/30 hover:border-purple-500 transition cursor-pointer">Sora</button>
+            <button data-value="higgsfield" onclick="pickSurveyAnswer('tools', 'higgsfield', this, true)" class="survey-opt px-2.5 py-1 rounded-full border border-[#2a3042] text-[11px] font-semibold text-slate-300 hover:bg-purple-900/30 hover:border-purple-500 transition cursor-pointer">Higgsfield</button>
+            <button data-value="suno" onclick="pickSurveyAnswer('tools', 'suno', this, true)" class="survey-opt px-2.5 py-1 rounded-full border border-[#2a3042] text-[11px] font-semibold text-slate-300 hover:bg-purple-900/30 hover:border-purple-500 transition cursor-pointer">Suno</button>
           </div>
         </div>
 
         <!-- Q3 Goals -->
         <div class="space-y-1.5">
-          <label class="block text-xs font-semibold text-slate-700">What do you want to get better at?</label>
+          <label class="block text-xs font-semibold text-slate-300">What do you want to get better at?</label>
           <div class="flex flex-wrap gap-1.5" data-survey-group="goals">
-            <button data-value="images" onclick="pickSurveyAnswer('goals', 'images', this, true)" class="survey-opt px-2.5 py-1 rounded-full border border-slate-300 text-[11px] font-semibold text-slate-700 hover:bg-blue-50 hover:border-blue-400 transition cursor-pointer">Images</button>
-            <button data-value="video" onclick="pickSurveyAnswer('goals', 'video', this, true)" class="survey-opt px-2.5 py-1 rounded-full border border-slate-300 text-[11px] font-semibold text-slate-700 hover:bg-blue-50 hover:border-blue-400 transition cursor-pointer">Video</button>
-            <button data-value="writing" onclick="pickSurveyAnswer('goals', 'writing', this, true)" class="survey-opt px-2.5 py-1 rounded-full border border-slate-300 text-[11px] font-semibold text-slate-700 hover:bg-blue-50 hover:border-blue-400 transition cursor-pointer">Writing</button>
-            <button data-value="code" onclick="pickSurveyAnswer('goals', 'code', this, true)" class="survey-opt px-2.5 py-1 rounded-full border border-slate-300 text-[11px] font-semibold text-slate-700 hover:bg-blue-50 hover:border-blue-400 transition cursor-pointer">Code</button>
-            <button data-value="research" onclick="pickSurveyAnswer('goals', 'research', this, true)" class="survey-opt px-2.5 py-1 rounded-full border border-slate-300 text-[11px] font-semibold text-slate-700 hover:bg-blue-50 hover:border-blue-400 transition cursor-pointer">Research</button>
-            <button data-value="general" onclick="pickSurveyAnswer('goals', 'general', this, true)" class="survey-opt px-2.5 py-1 rounded-full border border-slate-300 text-[11px] font-semibold text-slate-700 hover:bg-blue-50 hover:border-blue-400 transition cursor-pointer">General Chat</button>
+            <button data-value="images" onclick="pickSurveyAnswer('goals', 'images', this, true)" class="survey-opt px-2.5 py-1 rounded-full border border-[#2a3042] text-[11px] font-semibold text-slate-300 hover:bg-purple-900/30 hover:border-purple-500 transition cursor-pointer">Images</button>
+            <button data-value="video" onclick="pickSurveyAnswer('goals', 'video', this, true)" class="survey-opt px-2.5 py-1 rounded-full border border-[#2a3042] text-[11px] font-semibold text-slate-300 hover:bg-purple-900/30 hover:border-purple-500 transition cursor-pointer">Video</button>
+            <button data-value="writing" onclick="pickSurveyAnswer('goals', 'writing', this, true)" class="survey-opt px-2.5 py-1 rounded-full border border-[#2a3042] text-[11px] font-semibold text-slate-300 hover:bg-purple-900/30 hover:border-purple-500 transition cursor-pointer">Writing</button>
+            <button data-value="code" onclick="pickSurveyAnswer('goals', 'code', this, true)" class="survey-opt px-2.5 py-1 rounded-full border border-[#2a3042] text-[11px] font-semibold text-slate-300 hover:bg-purple-900/30 hover:border-purple-500 transition cursor-pointer">Code</button>
+            <button data-value="research" onclick="pickSurveyAnswer('goals', 'research', this, true)" class="survey-opt px-2.5 py-1 rounded-full border border-[#2a3042] text-[11px] font-semibold text-slate-300 hover:bg-purple-900/30 hover:border-purple-500 transition cursor-pointer">Research</button>
+            <button data-value="general" onclick="pickSurveyAnswer('goals', 'general', this, true)" class="survey-opt px-2.5 py-1 rounded-full border border-[#2a3042] text-[11px] font-semibold text-slate-300 hover:bg-purple-900/30 hover:border-purple-500 transition cursor-pointer">General Chat</button>
           </div>
         </div>
 
         <!-- Q4 Learning Style -->
         <div class="space-y-1.5">
-          <label class="block text-xs font-semibold text-slate-700">How do you learn best?</label>
+          <label class="block text-xs font-semibold text-slate-300">How do you learn best?</label>
           <div class="grid grid-cols-2 gap-1.5" data-survey-group="learningStyle">
-            <button data-value="lessons" onclick="pickSurveyAnswer('learningStyle', 'lessons', this, false)" class="survey-opt px-2 py-2 rounded-xl border border-slate-300 text-[11px] font-semibold text-slate-700 hover:bg-blue-50 hover:border-blue-400 transition cursor-pointer">Short lessons</button>
-            <button data-value="handsOn" onclick="pickSurveyAnswer('learningStyle', 'handsOn', this, false)" class="survey-opt px-2 py-2 rounded-xl border border-slate-300 text-[11px] font-semibold text-slate-700 hover:bg-blue-50 hover:border-blue-400 transition cursor-pointer">Hands-on practice</button>
-            <button data-value="watchCopy" onclick="pickSurveyAnswer('learningStyle', 'watchCopy', this, false)" class="survey-opt px-2 py-2 rounded-xl border border-slate-300 text-[11px] font-semibold text-slate-700 hover:bg-blue-50 hover:border-blue-400 transition cursor-pointer">Watch &amp; copy</button>
-            <button data-value="trialError" onclick="pickSurveyAnswer('learningStyle', 'trialError', this, false)" class="survey-opt px-2 py-2 rounded-xl border border-slate-300 text-[11px] font-semibold text-slate-700 hover:bg-blue-50 hover:border-blue-400 transition cursor-pointer">Trial &amp; error</button>
+            <button data-value="lessons" onclick="pickSurveyAnswer('learningStyle', 'lessons', this, false)" class="survey-opt px-2 py-2 rounded-xl border border-[#2a3042] text-[11px] font-semibold text-slate-300 hover:bg-purple-900/30 hover:border-purple-500 transition cursor-pointer">Short lessons</button>
+            <button data-value="handsOn" onclick="pickSurveyAnswer('learningStyle', 'handsOn', this, false)" class="survey-opt px-2 py-2 rounded-xl border border-[#2a3042] text-[11px] font-semibold text-slate-300 hover:bg-purple-900/30 hover:border-purple-500 transition cursor-pointer">Hands-on practice</button>
+            <button data-value="watchCopy" onclick="pickSurveyAnswer('learningStyle', 'watchCopy', this, false)" class="survey-opt px-2 py-2 rounded-xl border border-[#2a3042] text-[11px] font-semibold text-slate-300 hover:bg-purple-900/30 hover:border-purple-500 transition cursor-pointer">Watch &amp; copy</button>
+            <button data-value="trialError" onclick="pickSurveyAnswer('learningStyle', 'trialError', this, false)" class="survey-opt px-2 py-2 rounded-xl border border-[#2a3042] text-[11px] font-semibold text-slate-300 hover:bg-purple-900/30 hover:border-purple-500 transition cursor-pointer">Trial &amp; error</button>
           </div>
         </div>
 
         <div class="flex gap-2 pt-2">
-          <button onclick="skipOnboarding()" class="flex-1 py-2.5 rounded-xl text-xs font-semibold text-slate-600 hover:bg-slate-100 cursor-pointer">Skip for now</button>
-          <button onclick="completeOnboarding()" id="finishOnboardingBtn" class="flex-[2] py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-semibold text-xs cursor-pointer disabled:opacity-40">Start Learning</button>
+          <button onclick="skipOnboarding()" class="flex-1 py-2.5 rounded-xl text-xs font-semibold text-slate-400 hover:bg-[#1e2435] cursor-pointer">Skip for now</button>
+          <button onclick="completeOnboarding()" id="finishOnboardingBtn" class="flex-[2] py-2.5 rounded-xl bg-purple-600 hover:bg-purple-700 text-white font-semibold text-xs cursor-pointer disabled:opacity-40">Start Learning</button>
         </div>
       </div>
     </div>
@@ -1248,18 +1250,18 @@
   <!-- PROMPT CRITIC MODAL                                       -->
   <!-- ========================================================= -->
   <div id="promptCriticModal" class="hidden fixed inset-0 z-50 bg-slate-900/50 flex items-center justify-center p-4">
-    <div class="bg-white rounded-2xl border border-slate-200 shadow-2xl max-w-xl w-full max-h-[90vh] overflow-y-auto">
+    <div class="bg-[#1a1f2e] rounded-2xl border border-[#2a3042] shadow-2xl max-w-xl w-full max-h-[90vh] overflow-y-auto">
       <div class="p-6 space-y-4">
         <div class="flex items-center justify-between">
           <div>
-            <h3 class="font-bold text-base text-slate-900">🔍 Prompt Critic</h3>
-            <p class="text-xs text-slate-500">Paste a prompt you've written. I'll rewrite it and show you what changed.</p>
+            <h3 class="font-bold text-base text-slate-100">🔍 Prompt Critic</h3>
+            <p class="text-xs text-slate-400">Paste a prompt you've written. I'll rewrite it and show you what changed.</p>
           </div>
-          <button onclick="closeModal('promptCriticModal')" class="text-slate-400 hover:text-slate-700 text-xl leading-none">&times;</button>
+          <button onclick="closeModal('promptCriticModal')" class="text-slate-400 hover:text-slate-300 text-xl leading-none">&times;</button>
         </div>
         <div>
-          <label class="block text-xs font-semibold text-slate-700 mb-1">What AI tool is this prompt for?</label>
-          <select id="criticTargetTool" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-blue-600">
+          <label class="block text-xs font-semibold text-slate-300 mb-1">What AI tool is this prompt for?</label>
+          <select id="criticTargetTool" class="w-full px-3 py-2 rounded-xl border border-[#2a3042] text-sm focus:outline-none focus:border-purple-600">
             <option value="image">Image AI (Midjourney, DALL·E, Nano Banana, etc.)</option>
             <option value="video">Video AI (Sora, Runway, Higgsfield, Kling)</option>
             <option value="chat">Chat AI (ChatGPT, Gemini, Claude)</option>
@@ -1267,10 +1269,10 @@
           </select>
         </div>
         <div>
-          <label class="block text-xs font-semibold text-slate-700 mb-1">Your prompt</label>
-          <textarea id="criticPromptInput" rows="4" placeholder="Paste the prompt you've been using..." class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-blue-600"></textarea>
+          <label class="block text-xs font-semibold text-slate-300 mb-1">Your prompt</label>
+          <textarea id="criticPromptInput" rows="4" placeholder="Paste the prompt you've been using..." class="w-full px-3.5 py-2 rounded-xl border border-[#2a3042] text-sm focus:outline-none focus:border-purple-600"></textarea>
         </div>
-        <button onclick="runPromptCritic()" id="criticRunBtn" class="w-full py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm cursor-pointer">Critique &amp; Rewrite</button>
+        <button onclick="runPromptCritic()" id="criticRunBtn" class="w-full py-2.5 rounded-xl bg-purple-600 hover:bg-purple-700 text-white font-semibold text-sm cursor-pointer">Critique &amp; Rewrite</button>
       </div>
     </div>
   </div>
@@ -1279,18 +1281,18 @@
   <!-- PROMPT BUILDER MODAL (step-by-step wizard)                -->
   <!-- ========================================================= -->
   <div id="promptBuilderModal" class="hidden fixed inset-0 z-50 bg-slate-900/50 flex items-center justify-center p-4">
-    <div class="bg-white rounded-2xl border border-slate-200 shadow-2xl max-w-xl w-full max-h-[90vh] overflow-y-auto">
+    <div class="bg-[#1a1f2e] rounded-2xl border border-[#2a3042] shadow-2xl max-w-xl w-full max-h-[90vh] overflow-y-auto">
       <div class="p-6 space-y-4">
         <div class="flex items-center justify-between">
           <div>
-            <h3 class="font-bold text-base text-slate-900">🛠️ Prompt Builder</h3>
-            <p class="text-xs text-slate-500">Answer a few quick questions. I'll assemble a pro-quality prompt.</p>
+            <h3 class="font-bold text-base text-slate-100">🛠️ Prompt Builder</h3>
+            <p class="text-xs text-slate-400">Answer a few quick questions. I'll assemble a pro-quality prompt.</p>
           </div>
-          <button onclick="closeModal('promptBuilderModal')" class="text-slate-400 hover:text-slate-700 text-xl leading-none">&times;</button>
+          <button onclick="closeModal('promptBuilderModal')" class="text-slate-400 hover:text-slate-300 text-xl leading-none">&times;</button>
         </div>
         <div>
-          <label class="block text-xs font-semibold text-slate-700 mb-1">What are you making?</label>
-          <select id="builderType" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-blue-600">
+          <label class="block text-xs font-semibold text-slate-300 mb-1">What are you making?</label>
+          <select id="builderType" class="w-full px-3 py-2 rounded-xl border border-[#2a3042] text-sm focus:outline-none focus:border-purple-600">
             <option value="image">An image</option>
             <option value="video">A video clip</option>
             <option value="writing">Writing (essay, caption, email, story)</option>
@@ -1298,22 +1300,22 @@
           </select>
         </div>
         <div>
-          <label class="block text-xs font-semibold text-slate-700 mb-1">Main subject / topic</label>
-          <input id="builderSubject" type="text" placeholder="A golden retriever / my startup idea / a React form..." class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-blue-600" />
+          <label class="block text-xs font-semibold text-slate-300 mb-1">Main subject / topic</label>
+          <input id="builderSubject" type="text" placeholder="A golden retriever / my startup idea / a React form..." class="w-full px-3 py-2 rounded-xl border border-[#2a3042] text-sm focus:outline-none focus:border-purple-600" />
         </div>
         <div>
-          <label class="block text-xs font-semibold text-slate-700 mb-1">What's it doing / what's the goal?</label>
-          <input id="builderAction" type="text" placeholder="Running through a forest / pitching to investors / validating email..." class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-blue-600" />
+          <label class="block text-xs font-semibold text-slate-300 mb-1">What's it doing / what's the goal?</label>
+          <input id="builderAction" type="text" placeholder="Running through a forest / pitching to investors / validating email..." class="w-full px-3 py-2 rounded-xl border border-[#2a3042] text-sm focus:outline-none focus:border-purple-600" />
         </div>
         <div>
-          <label class="block text-xs font-semibold text-slate-700 mb-1">Setting / context (optional)</label>
-          <input id="builderContext" type="text" placeholder="Autumn evening / for a VC meeting / Next.js app..." class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-blue-600" />
+          <label class="block text-xs font-semibold text-slate-300 mb-1">Setting / context (optional)</label>
+          <input id="builderContext" type="text" placeholder="Autumn evening / for a VC meeting / Next.js app..." class="w-full px-3 py-2 rounded-xl border border-[#2a3042] text-sm focus:outline-none focus:border-purple-600" />
         </div>
         <div>
-          <label class="block text-xs font-semibold text-slate-700 mb-1">Style / tone (optional)</label>
-          <input id="builderStyle" type="text" placeholder="Cinematic / professional / minimalist..." class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-blue-600" />
+          <label class="block text-xs font-semibold text-slate-300 mb-1">Style / tone (optional)</label>
+          <input id="builderStyle" type="text" placeholder="Cinematic / professional / minimalist..." class="w-full px-3 py-2 rounded-xl border border-[#2a3042] text-sm focus:outline-none focus:border-purple-600" />
         </div>
-        <button onclick="runPromptBuilder()" class="w-full py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm cursor-pointer">Build My Prompt</button>
+        <button onclick="runPromptBuilder()" class="w-full py-2.5 rounded-xl bg-purple-600 hover:bg-purple-700 text-white font-semibold text-sm cursor-pointer">Build My Prompt</button>
       </div>
     </div>
   </div>
@@ -1323,20 +1325,20 @@
   <!-- SINGLE LESSON VIEWER MODAL                                -->
   <!-- ========================================================= -->
   <div id="lessonViewerModal" class="hidden fixed inset-0 z-[55] bg-slate-900/50 flex items-center justify-center p-4">
-    <div class="bg-white rounded-2xl border border-slate-200 shadow-2xl max-w-lg w-full max-h-[85vh] overflow-y-auto">
+    <div class="bg-[#1a1f2e] rounded-2xl border border-[#2a3042] shadow-2xl max-w-lg w-full max-h-[85vh] overflow-y-auto">
       <div class="p-6 space-y-3">
         <div class="flex items-center justify-between">
-          <span id="lessonViewerCat" class="text-[10px] font-bold uppercase tracking-wider text-blue-600"></span>
-          <button onclick="closeModal('lessonViewerModal')" class="text-slate-400 hover:text-slate-700 text-xl leading-none">&times;</button>
+          <span id="lessonViewerCat" class="text-[10px] font-bold uppercase tracking-wider text-purple-400"></span>
+          <button onclick="closeModal('lessonViewerModal')" class="text-slate-400 hover:text-slate-300 text-xl leading-none">&times;</button>
         </div>
-        <h3 id="lessonViewerTitle" class="font-bold text-lg text-slate-900"></h3>
-        <div id="lessonViewerBody" class="text-sm text-slate-700 leading-relaxed space-y-2.5"></div>
-        <div class="p-3 rounded-xl bg-blue-50 border border-blue-100 space-y-1.5">
-          <div class="text-[10px] font-bold uppercase tracking-wider text-blue-700">Try it now</div>
-          <div id="lessonViewerExercise" class="text-xs text-blue-900 leading-relaxed"></div>
-          <button onclick="sendLessonExerciseToChat()" class="mt-1 text-xs font-semibold text-blue-700 hover:text-blue-900 underline cursor-pointer">Send to chat →</button>
+        <h3 id="lessonViewerTitle" class="font-bold text-lg text-slate-100"></h3>
+        <div id="lessonViewerBody" class="text-sm text-slate-300 leading-relaxed space-y-2.5"></div>
+        <div class="p-3 rounded-xl bg-purple-900/30 border border-purple-800/30 space-y-1.5">
+          <div class="text-[10px] font-bold uppercase tracking-wider text-purple-300">Try it now</div>
+          <div id="lessonViewerExercise" class="text-xs text-purple-200 leading-relaxed"></div>
+          <button onclick="sendLessonExerciseToChat()" class="mt-1 text-xs font-semibold text-purple-300 hover:text-purple-200 underline cursor-pointer">Send to chat →</button>
         </div>
-        <button onclick="markLessonComplete()" id="lessonCompleteBtn" class="w-full py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-semibold text-xs cursor-pointer">Mark as Learned</button>
+        <button onclick="markLessonComplete()" id="lessonCompleteBtn" class="w-full py-2 rounded-xl bg-purple-600 hover:bg-purple-700 text-white font-semibold text-xs cursor-pointer">Mark as Learned</button>
       </div>
     </div>
   </div>
@@ -1383,10 +1385,10 @@
         pill.className = 'text-[10px] font-semibold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700';
       } else if (supaClient) {
         pill.textContent = 'Configured';
-        pill.className = 'text-[10px] font-semibold px-2 py-0.5 rounded-full bg-blue-100 text-blue-700';
+        pill.className = 'text-[10px] font-semibold px-2 py-0.5 rounded-full bg-purple-900/40 text-purple-300';
       } else {
         pill.textContent = 'Not configured';
-        pill.className = 'text-[10px] font-semibold px-2 py-0.5 rounded-full bg-slate-200 text-slate-600';
+        pill.className = 'text-[10px] font-semibold px-2 py-0.5 rounded-full bg-slate-200 text-slate-400';
       }
     }
 
@@ -1622,19 +1624,19 @@
       // Settings tier buttons
       const freeBtn = document.getElementById('tierBtnFree');
       const proBtn = document.getElementById('tierBtnPro');
-      if (freeBtn) freeBtn.className = `flex-1 p-2.5 rounded-lg border-2 ${tier === 'free' ? 'border-blue-500 bg-blue-50' : 'border-slate-300 bg-white'} text-center cursor-pointer hover:border-blue-400 transition`;
-      if (proBtn) proBtn.className = `flex-1 p-2.5 rounded-lg border-2 ${tier === 'pro' ? 'border-blue-500 bg-blue-50' : 'border-slate-300 bg-white'} text-center cursor-pointer hover:border-blue-400 transition`;
+      if (freeBtn) freeBtn.className = `flex-1 p-2.5 rounded-lg border-2 ${tier === 'free' ? 'border-purple-500 bg-purple-900/30' : 'border-[#2a3042] bg-[#1a1f2e]'} text-center cursor-pointer hover:border-purple-500 transition`;
+      if (proBtn) proBtn.className = `flex-1 p-2.5 rounded-lg border-2 ${tier === 'pro' ? 'border-purple-500 bg-purple-900/30' : 'border-[#2a3042] bg-[#1a1f2e]'} text-center cursor-pointer hover:border-purple-500 transition`;
       // Settings pill
       const pill = document.getElementById('settingsTierPill');
       if (pill) {
         pill.textContent = cfg.label;
-        pill.className = `text-[10px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider ${tier === 'pro' ? 'bg-blue-100 text-blue-700' : 'bg-slate-200 text-slate-600'}`;
+        pill.className = `text-[10px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider ${tier === 'pro' ? 'bg-purple-900/40 text-purple-300' : 'bg-slate-200 text-slate-400'}`;
       }
       // Header tier badge
       const badge = document.getElementById('tierBadge');
       if (badge) {
         badge.textContent = cfg.label;
-        badge.className = `hidden sm:flex items-center px-2 py-0.5 rounded-full font-semibold text-[10px] uppercase tracking-wider ${tier === 'pro' ? 'bg-blue-100 border border-blue-200 text-blue-700' : 'bg-slate-100 border border-slate-200 text-slate-600'}`;
+        badge.className = `hidden sm:flex items-center px-2 py-0.5 rounded-full font-semibold text-[10px] uppercase tracking-wider ${tier === 'pro' ? 'bg-purple-900/40 border border-purple-800 text-purple-300' : 'bg-[#1e2435] border border-[#2a3042] text-slate-400'}`;
       }
       // Credits meter in settings
       const cs = getCreditState();
@@ -1834,13 +1836,13 @@
       const submitBtn = document.getElementById('authSubmitBtn');
 
       if (mode === 'signin') {
-        tabIn.className = 'py-2 text-sm font-semibold rounded-lg bg-white text-blue-600 shadow-xs transition cursor-pointer';
-        tabUp.className = 'py-2 text-sm font-semibold rounded-lg text-slate-600 hover:text-slate-900 transition cursor-pointer';
+        tabIn.className = 'py-2 text-sm font-semibold rounded-lg bg-[#1a1f2e] text-purple-400 shadow-xs transition cursor-pointer';
+        tabUp.className = 'py-2 text-sm font-semibold rounded-lg text-slate-400 hover:text-slate-100 transition cursor-pointer';
         nameWrap.classList.add('hidden');
         submitBtn.textContent = 'Continue to Workspace';
       } else {
-        tabUp.className = 'py-2 text-sm font-semibold rounded-lg bg-white text-blue-600 shadow-xs transition cursor-pointer';
-        tabIn.className = 'py-2 text-sm font-semibold rounded-lg text-slate-600 hover:text-slate-900 transition cursor-pointer';
+        tabUp.className = 'py-2 text-sm font-semibold rounded-lg bg-[#1a1f2e] text-purple-400 shadow-xs transition cursor-pointer';
+        tabIn.className = 'py-2 text-sm font-semibold rounded-lg text-slate-400 hover:text-slate-100 transition cursor-pointer';
         nameWrap.classList.remove('hidden');
         submitBtn.textContent = 'Create Account & Enter';
       }
@@ -1986,14 +1988,14 @@
       section.classList.remove('hidden');
       list.innerHTML = accounts.map(acc => `
         <button type="button" onclick="quickSwitchAccount('${escapeHtml(acc.email)}')"
-          class="w-full flex items-center justify-between px-3 py-2 rounded-xl border border-slate-200 hover:border-blue-400 hover:bg-blue-50/50 text-left transition cursor-pointer">
+          class="w-full flex items-center justify-between px-3 py-2 rounded-xl border border-[#2a3042] hover:border-purple-500 hover:bg-purple-900/30/50 text-left transition cursor-pointer">
           <div class="flex items-center gap-2.5 min-w-0">
-            <span class="w-6 h-6 rounded-full bg-blue-100 text-blue-700 font-bold text-xs flex items-center justify-center shrink-0">
+            <span class="w-6 h-6 rounded-full bg-purple-900/40 text-purple-300 font-bold text-xs flex items-center justify-center shrink-0">
               ${escapeHtml(acc.name.charAt(0).toUpperCase())}
             </span>
-            <span class="text-xs font-semibold text-slate-800 truncate">${escapeHtml(acc.name)}</span>
+            <span class="text-xs font-semibold text-slate-200 truncate">${escapeHtml(acc.name)}</span>
           </div>
-          <span class="text-[11px] font-medium text-blue-600">Sign in &rarr;</span>
+          <span class="text-[11px] font-medium text-purple-400">Sign in &rarr;</span>
         </button>
       `).join('');
     }
@@ -2224,8 +2226,8 @@
         return;
       }
       list.innerHTML = userState.notifications.map(n => `
-        <div class="px-4 py-2.5 hover:bg-slate-50 flex items-start justify-between gap-2">
-          <span class="text-slate-700 leading-snug">${escapeHtml(n.text)}</span>
+        <div class="px-4 py-2.5 hover:bg-[#111827] flex items-start justify-between gap-2">
+          <span class="text-slate-300 leading-snug">${escapeHtml(n.text)}</span>
           <span class="text-[10px] text-slate-400 shrink-0">${escapeHtml(n.time)}</span>
         </div>
       `).join('');
@@ -2237,8 +2239,8 @@
     function switchSidebarSection(section) {
       const sidebarSections = ['chats', 'projects', 'skills'];
       const allTabs = ['chats', 'lessons', 'projects', 'skills'];
-      const inactiveClass = 'w-full flex items-center gap-2.5 px-3 py-2 rounded-lg text-slate-600 hover:bg-slate-100 text-xs font-semibold transition cursor-pointer';
-      const activeClass = 'w-full flex items-center gap-2.5 px-3 py-2 rounded-lg bg-blue-50 text-blue-700 text-xs font-semibold transition cursor-pointer';
+      const inactiveClass = 'w-full flex items-center gap-2.5 px-3 py-2 rounded-lg text-slate-400 hover:bg-[#1e2435] text-xs font-semibold transition cursor-pointer';
+      const activeClass = 'w-full flex items-center gap-2.5 px-3 py-2 rounded-lg bg-purple-900/30 text-purple-300 text-xs font-semibold transition cursor-pointer';
       // Reset all tabs to inactive
       allTabs.forEach(key => {
         const tab = document.getElementById('navTab' + key.charAt(0).toUpperCase() + key.slice(1));
@@ -2287,7 +2289,7 @@
         const isSelected = chat.id === activeChatId;
         return `
           <div onclick="loadChat('${chat.id}')"
-            class="group flex items-center justify-between px-3 py-2 rounded-xl text-xs cursor-pointer transition ${isSelected ? 'bg-blue-50 text-blue-700 font-semibold' : 'text-slate-700 hover:bg-slate-200/60'}">
+            class="group flex items-center justify-between px-3 py-2 rounded-xl text-xs cursor-pointer transition ${isSelected ? 'bg-purple-900/30 text-purple-300 font-semibold' : 'text-slate-300 hover:bg-[#2a3042]/60'}">
             <span class="truncate pr-2">${escapeHtml(chat.title)}</span>
             <button onclick="deleteChat(event, '${chat.id}')" class="opacity-0 group-hover:opacity-100 text-slate-400 hover:text-red-600 px-1">&times;</button>
           </div>
@@ -2299,10 +2301,10 @@
       const list = document.getElementById('projectsList');
       if (!userState.projects.length) {
         list.innerHTML = `
-          <div class="p-4 rounded-xl border border-dashed border-slate-300 text-center space-y-2">
-            <div class="text-xs font-medium text-slate-600">No projects yet</div>
+          <div class="p-4 rounded-xl border border-dashed border-[#2a3042] text-center space-y-2">
+            <div class="text-xs font-medium text-slate-400">No projects yet</div>
             <p class="text-[11px] text-slate-400">Create a project to keep specialized chats and instructions organized.</p>
-            <button onclick="openCreateProjectModal()" class="px-3 py-1.5 rounded-lg bg-blue-600 text-white text-xs font-semibold cursor-pointer">+ Create First Project</button>
+            <button onclick="openCreateProjectModal()" class="px-3 py-1.5 rounded-lg bg-purple-600 text-white text-xs font-semibold cursor-pointer">+ Create First Project</button>
           </div>
         `;
         return;
@@ -2311,12 +2313,12 @@
         const isSelected = proj.id === activeProjectId;
         return `
           <div onclick="selectProject('${proj.id}')"
-            class="p-3 rounded-xl border cursor-pointer transition ${isSelected ? 'bg-blue-50 border-blue-300' : 'bg-white border-slate-200 hover:border-blue-300'}">
+            class="p-3 rounded-xl border cursor-pointer transition ${isSelected ? 'bg-purple-900/30 border-purple-500' : 'bg-[#1a1f2e] border-[#2a3042] hover:border-purple-500'}">
             <div class="flex items-center justify-between">
-              <span class="font-semibold text-xs text-slate-900">${escapeHtml(proj.title)}</span>
+              <span class="font-semibold text-xs text-slate-100">${escapeHtml(proj.title)}</span>
               <button onclick="deleteProject(event, '${proj.id}')" class="text-slate-400 hover:text-red-600 text-xs">&times;</button>
             </div>
-            ${proj.context ? `<p class="text-[11px] text-slate-500 mt-1 line-clamp-2">${escapeHtml(proj.context)}</p>` : ''}
+            ${proj.context ? `<p class="text-[11px] text-slate-400 mt-1 line-clamp-2">${escapeHtml(proj.context)}</p>` : ''}
           </div>
         `;
       }).join('');
@@ -2329,15 +2331,15 @@
         return;
       }
       list.innerHTML = userState.skills.map(skill => `
-        <div class="p-3 rounded-xl border ${skill.active ? 'bg-blue-50/80 border-blue-300' : 'bg-white border-slate-200'} space-y-1.5">
+        <div class="p-3 rounded-xl border ${skill.active ? 'bg-purple-900/30/80 border-purple-500' : 'bg-[#1a1f2e] border-[#2a3042]'} space-y-1.5">
           <div class="flex items-center justify-between gap-2">
-            <span class="font-semibold text-xs text-slate-900 truncate">${escapeHtml(skill.name)}</span>
+            <span class="font-semibold text-xs text-slate-100 truncate">${escapeHtml(skill.name)}</span>
             <button onclick="toggleSkill('${skill.id}')"
-              class="px-2 py-0.5 rounded-full text-[10px] font-semibold cursor-pointer transition ${skill.active ? 'bg-blue-600 text-white' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'}">
+              class="px-2 py-0.5 rounded-full text-[10px] font-semibold cursor-pointer transition ${skill.active ? 'bg-purple-600 text-white' : 'bg-[#1e2435] text-slate-400 hover:bg-[#2a3042]'}">
               ${skill.active ? 'Active' : 'Enable'}
             </button>
           </div>
-          <p class="text-[11px] text-slate-500 line-clamp-2">${escapeHtml(skill.instructions)}</p>
+          <p class="text-[11px] text-slate-400 line-clamp-2">${escapeHtml(skill.instructions)}</p>
         </div>
       `).join('');
     }
@@ -2941,10 +2943,10 @@
       const btn = document.getElementById('webResearchToggleBtn');
       const label = document.getElementById('webResearchLabel');
       if (webResearchEnabled) {
-        btn.className = 'inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-blue-50 border border-blue-200 text-xs font-semibold text-blue-700 hover:bg-blue-100 transition cursor-pointer';
+        btn.className = 'inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-purple-900/30 border border-purple-800 text-xs font-semibold text-purple-300 hover:bg-purple-900/40 transition cursor-pointer';
         label.textContent = 'Web Research: ON';
       } else {
-        btn.className = 'inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-slate-100 border border-slate-200 text-xs font-semibold text-slate-600 hover:bg-slate-200 transition cursor-pointer';
+        btn.className = 'inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#1e2435] border border-[#2a3042] text-xs font-semibold text-slate-400 hover:bg-[#2a3042] transition cursor-pointer';
         label.textContent = 'Web Research: OFF';
       }
     }
@@ -3051,12 +3053,12 @@
       div.id = 'emptyChatHero';
       div.className = 'max-w-2xl mx-auto pt-8 sm:pt-14 text-center space-y-6';
       div.innerHTML = `
-        <div class="w-14 h-14 rounded-2xl bg-blue-600 text-white flex items-center justify-center mx-auto shadow-lg shadow-blue-600/25">
+        <div class="w-14 h-14 rounded-2xl bg-purple-600 text-white flex items-center justify-center mx-auto shadow-lg shadow-purple-600/25">
           ${getTrinityEmblemSvg('w-8 h-8')}
         </div>
         <div class="space-y-2">
-          <h1 class="text-2xl sm:text-3xl font-bold text-slate-900">How can I help today?</h1>
-          <p class="text-sm text-slate-500 max-w-md mx-auto">Run live multi-source web research, stream answers in real time, or ask Trinity to generate images right in chat.</p>
+          <h1 class="text-2xl sm:text-3xl font-bold text-slate-100">How can I help today?</h1>
+          <p class="text-sm text-slate-400 max-w-md mx-auto">Run live multi-source web research, stream answers in real time, or ask Trinity to generate images right in chat.</p>
         </div>
       `;
       return div;
@@ -3585,10 +3587,10 @@ Rules for image generation:
       if (!sources || !sources.length) return '';
       return `
         <div class="flex flex-wrap items-center gap-1.5 mb-2">
-          <span class="text-[11px] font-semibold text-blue-700 mr-0.5">Verified Sources:</span>
+          <span class="text-[11px] font-semibold text-purple-300 mr-0.5">Verified Sources:</span>
           ${sources.map(s => `
             <a href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer"
-              class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-blue-50 hover:bg-blue-100 border border-blue-200 text-blue-700 text-[11px] font-medium transition">
+              class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-purple-900/30 hover:bg-purple-900/40 border border-purple-800 text-purple-300 text-[11px] font-medium transition">
               <span>${escapeHtml(s.domain || s.title)}</span>
               <span>&#8599;</span>
             </a>
@@ -3612,12 +3614,12 @@ Rules for image generation:
       const safePayload = encodeURIComponent(cleanContent);
       const suggested = detectExportType(content);
       const btnStyles = {
-        docs: { bg: 'bg-blue-600 hover:bg-blue-700 text-white', label: '→ Open in Google Docs' },
+        docs: { bg: 'bg-purple-600 hover:bg-purple-700 text-white', label: '→ Open in Google Docs' },
         slides: { bg: 'bg-amber-500 hover:bg-amber-600 text-white', label: '→ Open in Google Slides' },
         sheets: { bg: 'bg-emerald-600 hover:bg-emerald-700 text-white', label: '→ Open in Google Sheets' },
         gmail: { bg: 'bg-red-500 hover:bg-red-600 text-white', label: '→ Draft in Gmail' }
       };
-      let html = '<div class="pt-2.5 mt-2 border-t border-slate-100 flex flex-wrap items-center gap-1.5">';
+      let html = '<div class="pt-2.5 mt-2 border-t border-[#232838] flex flex-wrap items-center gap-1.5">';
       if (suggested && btnStyles[suggested]) {
         const s = btnStyles[suggested];
         html += `<button onclick="exportToGoogleApp('${suggested}', '${safePayload}')" class="px-3.5 py-1.5 rounded-lg ${s.bg} text-xs font-semibold cursor-pointer transition shadow-xs">${s.label}</button>`;
@@ -3627,10 +3629,10 @@ Rules for image generation:
       }
       const others = ['docs', 'slides', 'sheets', 'gmail'].filter(t => t !== suggested);
       const smallStyles = {
-        docs: 'bg-blue-50 hover:bg-blue-100 border-blue-200 text-blue-700',
+        docs: 'bg-purple-900/30 hover:bg-purple-900/40 border-purple-800 text-purple-300',
         slides: 'bg-amber-50 hover:bg-amber-100 border-amber-200 text-amber-800',
         sheets: 'bg-emerald-50 hover:bg-emerald-100 border-emerald-200 text-emerald-700',
-        gmail: 'bg-slate-100 hover:bg-slate-200 border-slate-200 text-slate-700'
+        gmail: 'bg-[#1e2435] hover:bg-[#2a3042] border-[#2a3042] text-slate-300'
       };
       const labels = { docs: 'Docs', slides: 'Slides', sheets: 'Sheets', gmail: 'Gmail' };
       others.forEach(t => {
@@ -3647,14 +3649,14 @@ Rules for image generation:
 
       if (role === 'user') {
         wrapper.innerHTML = `
-          <div class="max-w-[82%] px-4 py-3 rounded-2xl rounded-tr-xs bg-blue-600 text-white text-sm leading-relaxed shadow-xs whitespace-pre-wrap">${escapeHtml(content)}</div>
+          <div class="max-w-[82%] px-4 py-3 rounded-2xl rounded-tr-xs bg-purple-600 text-white text-sm leading-relaxed shadow-xs whitespace-pre-wrap">${escapeHtml(content)}</div>
         `;
       } else {
         wrapper.innerHTML = `
-          <div class="w-7 h-7 rounded-lg bg-blue-600 text-white flex items-center justify-center shrink-0 mt-0.5 shadow-2xs">
+          <div class="w-7 h-7 rounded-lg bg-purple-600 text-white flex items-center justify-center shrink-0 mt-0.5 shadow-2xs">
             ${getTrinityEmblemSvg('w-4 h-4')}
           </div>
-          <div class="flex-1 min-w-0 text-sm text-slate-800 leading-relaxed space-y-2">
+          <div class="flex-1 min-w-0 text-sm text-slate-200 leading-relaxed space-y-2">
             ${renderSourcePillsHtml(sources)}
             <div class="prose-content space-y-2">${formatMarkdownSafe(content)}</div>
             ${renderGoogleExportBarHtml(content)}
@@ -3674,10 +3676,10 @@ Rules for image generation:
         wrapper.className = 'max-w-3xl mx-auto flex gap-3.5 justify-start';
 
         wrapper.innerHTML = `
-          <div class="w-7 h-7 rounded-lg bg-blue-600 text-white flex items-center justify-center shrink-0 mt-0.5 shadow-2xs">
+          <div class="w-7 h-7 rounded-lg bg-purple-600 text-white flex items-center justify-center shrink-0 mt-0.5 shadow-2xs">
             ${getTrinityEmblemSvg('w-4 h-4')}
           </div>
-          <div class="flex-1 min-w-0 text-sm text-slate-800 leading-relaxed space-y-2">
+          <div class="flex-1 min-w-0 text-sm text-slate-200 leading-relaxed space-y-2">
             ${renderSourcePillsHtml(sources)}
             <div class="prose-content space-y-2"></div>
             <div class="google-export-slot"></div>
@@ -3725,7 +3727,7 @@ Rules for image generation:
       div.id = id;
       div.className = 'max-w-3xl mx-auto flex items-center p-1';
       div.innerHTML = `
-        <svg class="w-7 h-7 text-blue-600" viewBox="0 0 48 48" fill="none">
+        <svg class="w-7 h-7 text-purple-400" viewBox="0 0 48 48" fill="none">
           <g class="trinity-orbit-cw">
             <ellipse cx="24" cy="24" rx="18" ry="7" stroke="#2563eb" stroke-width="2" stroke-opacity="0.85"/>
             <circle cx="42" cy="24" r="2.8" fill="#2563eb"/>
@@ -3786,17 +3788,17 @@ Rules for image generation:
       escaped = escaped.replace(codeBlockRegex, (_, lang, code) => {
         return `<pre class="p-3.5 rounded-xl bg-slate-900 text-slate-100 text-xs my-2" style="white-space:pre-wrap;word-break:break-word;overflow-x:hidden;"><code>${code}</code></pre>`;
       });
-      escaped = escaped.replace(/`([^`]+)`/g, '<code class="px-1.5 py-0.5 rounded bg-slate-100 text-blue-700 text-xs">$1</code>');
-      escaped = escaped.replace(/\*\*([^*]+)\*\*/g, '<strong class="font-semibold text-slate-900">$1</strong>');
+      escaped = escaped.replace(/`([^`]+)`/g, '<code class="px-1.5 py-0.5 rounded bg-[#1e2435] text-purple-300 text-xs">$1</code>');
+      escaped = escaped.replace(/\*\*([^*]+)\*\*/g, '<strong class="font-semibold text-slate-100">$1</strong>');
 
       // Render markdown images: ![alt](url) — supports Pollinations and any image URL
       escaped = escaped.replace(/!\[([^\]]*)\]\((https?:\/\/[^\s)]+)\)/g, (_, alt, url) => {
         // Decode HTML entities back for the URL (escapeHtml encoded &, ", etc.)
         const cleanUrl = url.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'");
         const isPollinations = cleanUrl.includes('image.pollinations.ai');
-        return `<div class="my-3 rounded-xl overflow-hidden border border-slate-200 bg-slate-50">
+        return `<div class="my-3 rounded-xl overflow-hidden border border-[#2a3042] bg-[#111827]">
           <img src="${cleanUrl}" alt="${alt}" class="w-full max-w-lg rounded-t-xl" style="min-height:200px;background:#f1f5f9;" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\\'p-4 text-xs text-slate-400 text-center\\'>Image failed to load</div>'" />
-          ${alt ? `<div class="px-3 py-2 text-xs text-slate-500 ${isPollinations ? 'flex items-center justify-between' : ''}">${alt}${isPollinations ? '<span class="text-[10px] text-slate-400">via Pollinations AI</span>' : ''}</div>` : ''}
+          ${alt ? `<div class="px-3 py-2 text-xs text-slate-400 ${isPollinations ? 'flex items-center justify-between' : ''}">${alt}${isPollinations ? '<span class="text-[10px] text-slate-400">via Pollinations AI</span>' : ''}</div>` : ''}
         </div>`;
       });
 
@@ -3820,8 +3822,8 @@ Rules for image generation:
       if (!userState.onboarded) {
         surveyAnswers = { experience: null, tools: [], goals: [], learningStyle: null };
         document.querySelectorAll('.survey-opt').forEach(b => {
-          b.classList.remove('bg-blue-600', 'text-white', 'border-blue-600');
-          b.classList.add('text-slate-700', 'border-slate-300');
+          b.classList.remove('bg-purple-600', 'text-white', 'border-purple-600');
+          b.classList.add('text-slate-300', 'border-[#2a3042]');
         });
         document.getElementById('onboardingModal').classList.remove('hidden');
       }
@@ -3833,24 +3835,24 @@ Rules for image generation:
         const idx = arr.indexOf(value);
         if (idx >= 0) {
           arr.splice(idx, 1);
-          btn.classList.remove('bg-blue-600', 'text-white', 'border-blue-600');
-          btn.classList.add('text-slate-700', 'border-slate-300');
+          btn.classList.remove('bg-purple-600', 'text-white', 'border-purple-600');
+          btn.classList.add('text-slate-300', 'border-[#2a3042]');
         } else {
           arr.push(value);
-          btn.classList.add('bg-blue-600', 'text-white', 'border-blue-600');
-          btn.classList.remove('text-slate-700', 'border-slate-300');
+          btn.classList.add('bg-purple-600', 'text-white', 'border-purple-600');
+          btn.classList.remove('text-slate-300', 'border-[#2a3042]');
         }
       } else {
         surveyAnswers[group] = value;
         const groupEl = document.querySelector(`[data-survey-group="${group}"]`);
         if (groupEl) {
           groupEl.querySelectorAll('.survey-opt').forEach(b => {
-            b.classList.remove('bg-blue-600', 'text-white', 'border-blue-600');
-            b.classList.add('text-slate-700', 'border-slate-300');
+            b.classList.remove('bg-purple-600', 'text-white', 'border-purple-600');
+            b.classList.add('text-slate-300', 'border-[#2a3042]');
           });
         }
-        btn.classList.add('bg-blue-600', 'text-white', 'border-blue-600');
-        btn.classList.remove('text-slate-700', 'border-slate-300');
+        btn.classList.add('bg-purple-600', 'text-white', 'border-purple-600');
+        btn.classList.remove('text-slate-300', 'border-[#2a3042]');
       }
     }
 
@@ -4067,16 +4069,16 @@ Build them a complete, pro-quality prompt. Respond in this exact format:
       if (freeBtn && proBtn) {
         if (tier === 'pro') {
           freeBtn.textContent = 'Downgrade to Free';
-          freeBtn.className = 'w-full py-2.5 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-500 font-semibold text-sm transition cursor-pointer border border-slate-200';
+          freeBtn.className = 'w-full py-2.5 rounded-xl bg-[#111827] hover:bg-[#1e2435] text-slate-400 font-semibold text-sm transition cursor-pointer border border-[#2a3042]';
           proBtn.textContent = '✓ Current Plan';
-          proBtn.className = 'w-full py-2.5 rounded-xl bg-blue-100 text-blue-700 font-semibold text-sm border-2 border-blue-300 cursor-default';
+          proBtn.className = 'w-full py-2.5 rounded-xl bg-purple-900/40 text-purple-300 font-semibold text-sm border-2 border-purple-500 cursor-default';
           proBtn.onclick = null;
         } else {
           freeBtn.textContent = '✓ Current Plan';
-          freeBtn.className = 'w-full py-2.5 rounded-xl bg-slate-100 text-slate-700 font-semibold text-sm border-2 border-slate-300 cursor-default';
+          freeBtn.className = 'w-full py-2.5 rounded-xl bg-[#1e2435] text-slate-300 font-semibold text-sm border-2 border-[#2a3042] cursor-default';
           freeBtn.onclick = null;
           proBtn.textContent = 'Upgrade to Pro →';
-          proBtn.className = 'w-full py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm transition cursor-pointer shadow-sm shadow-blue-600/25';
+          proBtn.className = 'w-full py-2.5 rounded-xl bg-purple-600 hover:bg-purple-700 text-white font-semibold text-sm transition cursor-pointer shadow-sm shadow-purple-600/25';
           proBtn.onclick = () => { openCheckoutPage(); };
         }
       }
@@ -4205,7 +4207,7 @@ Build them a complete, pro-quality prompt. Respond in this exact format:
       // Avatar
       const initials = name.split(' ').map(w => w[0]).join('').toUpperCase().slice(0, 2) || '?';
       document.getElementById('profileAvatar').textContent = initials;
-      document.getElementById('profileAvatar').className = `w-16 h-16 rounded-2xl ${tier === 'pro' ? 'bg-blue-600' : 'bg-slate-600'} text-white flex items-center justify-center text-2xl font-bold shrink-0`;
+      document.getElementById('profileAvatar').className = `w-16 h-16 rounded-2xl ${tier === 'pro' ? 'bg-purple-600' : 'bg-slate-600'} text-white flex items-center justify-center text-2xl font-bold shrink-0`;
 
       // Name & email
       document.getElementById('profileDisplayName').textContent = name;
@@ -4215,17 +4217,17 @@ Build them a complete, pro-quality prompt. Respond in this exact format:
       const badge = document.getElementById('profileTierBadge');
       if (tier === 'pro') {
         badge.textContent = '⭐ Pro';
-        badge.className = 'text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-blue-100 text-blue-700 uppercase tracking-wider';
+        badge.className = 'text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-purple-900/40 text-purple-300 uppercase tracking-wider';
       } else {
         badge.textContent = 'Free';
-        badge.className = 'text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600 uppercase tracking-wider';
+        badge.className = 'text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-[#1e2435] text-slate-400 uppercase tracking-wider';
       }
 
       // Account type
       const acctType = document.getElementById('profileAccountType');
       if (isGuest) { acctType.textContent = 'Guest'; acctType.className = 'text-[10px] font-medium px-2 py-0.5 rounded-full bg-amber-50 text-amber-600 border border-amber-100'; }
-      else if (isCloud) { acctType.textContent = 'Cloud'; acctType.className = 'text-[10px] font-medium px-2 py-0.5 rounded-full bg-blue-50 text-blue-600 border border-blue-100'; }
-      else { acctType.textContent = 'Local'; acctType.className = 'text-[10px] font-medium px-2 py-0.5 rounded-full bg-slate-50 text-slate-500 border border-slate-200'; }
+      else if (isCloud) { acctType.textContent = 'Cloud'; acctType.className = 'text-[10px] font-medium px-2 py-0.5 rounded-full bg-purple-900/30 text-purple-400 border border-purple-800/30'; }
+      else { acctType.textContent = 'Local'; acctType.className = 'text-[10px] font-medium px-2 py-0.5 rounded-full bg-[#111827] text-slate-400 border border-[#2a3042]'; }
 
       // Learning profile
       const profile = userState.profile || {};
@@ -4292,7 +4294,7 @@ Build them a complete, pro-quality prompt. Respond in this exact format:
       if (!chats.length) {
         list.innerHTML = `<div class="text-center py-12 space-y-2">
           <div class="text-3xl">💬</div>
-          <p class="text-sm font-medium text-slate-500">${filter ? 'No matching chats' : 'No chats yet'}</p>
+          <p class="text-sm font-medium text-slate-400">${filter ? 'No matching chats' : 'No chats yet'}</p>
           <p class="text-xs text-slate-400">${filter ? 'Try a different search term.' : 'Start a conversation with Trinity!'}</p>
         </div>`;
         return;
@@ -4305,20 +4307,20 @@ Build them a complete, pro-quality prompt. Respond in this exact format:
         const timeStr = lastMsg && lastMsg.time ? formatChatTime(lastMsg.time) : '';
         const isActive = chat.id === activeChatId;
 
-        return `<div class="group rounded-xl border ${isActive ? 'border-blue-200 bg-blue-50/50' : 'border-slate-100 hover:border-slate-200 hover:bg-slate-50'} p-3 transition">
+        return `<div class="group rounded-xl border ${isActive ? 'border-purple-800 bg-purple-900/30/50' : 'border-[#232838] hover:border-[#2a3042] hover:bg-[#111827]'} p-3 transition">
           <div class="flex items-start justify-between gap-2">
             <div class="flex-1 min-w-0 cursor-pointer" onclick="loadChat('${chat.id}'); closeChatHistoryPage();">
               <div class="flex items-center gap-2">
-                <h4 id="chatTitle_${chat.id}" class="text-xs font-semibold ${isActive ? 'text-blue-700' : 'text-slate-800'} truncate">${escapeHtml(chat.title)}</h4>
-                ${isActive ? '<span class="shrink-0 text-[9px] font-bold px-1.5 py-0.5 rounded-full bg-blue-100 text-blue-600 uppercase">Active</span>' : ''}
+                <h4 id="chatTitle_${chat.id}" class="text-xs font-semibold ${isActive ? 'text-purple-300' : 'text-slate-200'} truncate">${escapeHtml(chat.title)}</h4>
+                ${isActive ? '<span class="shrink-0 text-[9px] font-bold px-1.5 py-0.5 rounded-full bg-purple-900/40 text-purple-400 uppercase">Active</span>' : ''}
               </div>
               <p class="text-[11px] text-slate-400 mt-0.5 truncate">${escapeHtml(preview)}</p>
             </div>
             <div class="flex items-center gap-0.5 shrink-0 opacity-0 group-hover:opacity-100 transition">
-              <button onclick="renameChatPrompt('${chat.id}')" class="p-1.5 rounded-lg text-slate-400 hover:text-blue-600 hover:bg-blue-50 transition cursor-pointer" title="Rename">
+              <button onclick="renameChatPrompt('${chat.id}')" class="p-1.5 rounded-lg text-slate-400 hover:text-purple-400 hover:bg-purple-900/30 transition cursor-pointer" title="Rename">
                 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg>
               </button>
-              <button onclick="deleteChatFromHistory('${chat.id}')" class="p-1.5 rounded-lg text-slate-400 hover:text-red-600 hover:bg-red-50 transition cursor-pointer" title="Delete">
+              <button onclick="deleteChatFromHistory('${chat.id}')" class="p-1.5 rounded-lg text-slate-400 hover:text-red-600 hover:bg-red-900/30 transition cursor-pointer" title="Delete">
                 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
               </button>
             </div>
@@ -4385,17 +4387,17 @@ Build them a complete, pro-quality prompt. Respond in this exact format:
       const tierLabel = document.getElementById('usageTierLabel');
       if (tier === 'pro') {
         tierLabel.textContent = '⭐ Pro';
-        tierLabel.className = 'text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-blue-100 text-blue-700 uppercase tracking-wider';
+        tierLabel.className = 'text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-purple-900/40 text-purple-300 uppercase tracking-wider';
       } else {
         tierLabel.textContent = 'Free';
-        tierLabel.className = 'text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600 uppercase tracking-wider';
+        tierLabel.className = 'text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-[#1e2435] text-slate-400 uppercase tracking-wider';
       }
 
       // Credits bar
       document.getElementById('usageCreditsUsed').textContent = `${used} / ${max}`;
       const bar = document.getElementById('usageCreditBar');
       bar.style.width = pct + '%';
-      bar.className = `h-full rounded-full transition-all ${pct > 85 ? 'bg-red-500' : pct > 60 ? 'bg-amber-500' : 'bg-blue-500'}`;
+      bar.className = `h-full rounded-full transition-all ${pct > 85 ? 'bg-red-500' : pct > 60 ? 'bg-amber-500' : 'bg-purple-900/300'}`;
       document.getElementById('usageCreditsMax').textContent = `${max} daily limit`;
 
       // Upgrade button visibility
@@ -4418,8 +4420,8 @@ Build them a complete, pro-quality prompt. Respond in this exact format:
         actDiv.innerHTML = todayChats.slice(-5).reverse().map(c => {
           const title = c.title || c.messages?.[0]?.content?.slice(0, 40) || 'Chat';
           const msgCount = c.messages?.length || 0;
-          return `<div class="flex items-center justify-between py-1.5 border-b border-slate-50">
-            <span class="text-xs text-slate-700 truncate max-w-[200px]">${title}</span>
+          return `<div class="flex items-center justify-between py-1.5 border-b border-[#1e2435]">
+            <span class="text-xs text-slate-300 truncate max-w-[200px]">${title}</span>
             <span class="text-[11px] text-slate-400">${msgCount} msgs</span>
           </div>`;
         }).join('');
@@ -4438,9 +4440,9 @@ Build them a complete, pro-quality prompt. Respond in this exact format:
       // Update tab styles
       document.querySelectorAll('.lesson-cat-tab').forEach(btn => {
         if (btn.dataset.cat === cat) {
-          btn.className = 'lesson-cat-tab px-3 py-1.5 rounded-full text-xs font-semibold bg-blue-600 text-white cursor-pointer whitespace-nowrap';
+          btn.className = 'lesson-cat-tab px-3 py-1.5 rounded-full text-xs font-semibold bg-purple-600 text-white cursor-pointer whitespace-nowrap';
         } else {
-          btn.className = 'lesson-cat-tab px-3 py-1.5 rounded-full text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 cursor-pointer whitespace-nowrap';
+          btn.className = 'lesson-cat-tab px-3 py-1.5 rounded-full text-xs font-semibold bg-[#1e2435] text-slate-400 hover:bg-[#2a3042] cursor-pointer whitespace-nowrap';
         }
       });
       renderLessonsPage();
@@ -4454,15 +4456,15 @@ Build them a complete, pro-quality prompt. Respond in this exact format:
       grid.innerHTML = filtered.map(l => {
         const done = progress[l.id];
         const catBadge = { image: 'Images', video: 'Video', chat: 'Chat/Writing', code: 'Code', general: 'General' }[l.cat] || l.cat;
-        const catColor = { image: 'text-purple-600', video: 'text-rose-600', chat: 'text-blue-600', code: 'text-amber-600', general: 'text-teal-600' }[l.cat] || 'text-blue-600';
+        const catColor = { image: 'text-purple-600', video: 'text-rose-600', chat: 'text-purple-400', code: 'text-amber-600', general: 'text-teal-600' }[l.cat] || 'text-purple-400';
         return `
-          <button onclick="openLessonInPage('${l.id}')" class="w-full p-4 rounded-xl border ${done ? 'bg-emerald-50/60 border-emerald-200' : 'bg-white border-slate-200'} hover:border-blue-400 hover:shadow-sm text-left transition cursor-pointer">
+          <button onclick="openLessonInPage('${l.id}')" class="w-full p-4 rounded-xl border ${done ? 'bg-emerald-50/60 border-emerald-200' : 'bg-[#1a1f2e] border-[#2a3042]'} hover:border-purple-500 hover:shadow-sm text-left transition cursor-pointer">
             <div class="flex items-center justify-between mb-1.5">
               <span class="text-[10px] font-bold uppercase tracking-wider ${catColor}">${escapeHtml(catBadge)}</span>
               ${done ? '<span class="text-[10px] font-bold text-emerald-600 bg-emerald-100 px-2 py-0.5 rounded-full">✓ Learned</span>' : '<span class="text-[10px] font-medium text-slate-400">New</span>'}
             </div>
-            <div class="font-semibold text-sm text-slate-900 mb-1">${escapeHtml(l.title)}</div>
-            <div class="text-[11px] text-slate-500 leading-relaxed">${escapeHtml(l.body[0].slice(0, 140))}...</div>
+            <div class="font-semibold text-sm text-slate-100 mb-1">${escapeHtml(l.title)}</div>
+            <div class="text-[11px] text-slate-400 leading-relaxed">${escapeHtml(l.body[0].slice(0, 140))}...</div>
           </button>
         `;
       }).join('');
